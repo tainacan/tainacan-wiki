@@ -85,7 +85,15 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    > ○ Nota: O controle de visibilidade do “item” para o público externo é definido pelo “status da coleção”. 
 
-   ● **“Privado”:** O “item” fica visível apenas para editores da coleção. Consulte Permissões de Usuários para saber mais.
+   ● **“Privado”:** O “item” fica visível apenas para quem o criou e para quem tem permissão de ver itens privados de outras pessoas. Consulte Permissões de Usuários para saber mais;
+
+   ● **“Pendente”**: O “item” ainda não é publicado, nem de forma privada, e não tem endereço (URL) próprio. Serve para indicar que o “item” está pronto para ser revisado e publicado por alguém com permissão para isso. Disponível a partir da versão 0.21.14.
+
+   > Nota: Ao contrário do “rascunho”, um “item” pendente só pode ser salvo com todos os metadados obrigatórios preenchidos.
+
+   > Nota: Usuários que podem editar itens, mas não podem publicá-los, conseguem salvar seus próprios “itens” como “rascunho” ou “pendente”. Para publicar, é preciso a permissão de publicar itens. Para editar ou remover “itens” privados, há permissões próprias, separadas da permissão de editar itens de outras pessoas. Consulte Permissões de Usuários para saber mais.
+
+   > Nota: Na lista de “itens” da “coleção”, os “itens” pendentes aparecem na aba “Pendente”.
 
    ![Acesse o painel de controle](\_assets\images\Criar_Itens_Status_item.png)
 
