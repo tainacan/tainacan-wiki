@@ -83,6 +83,25 @@ d. **“Termo pai”**: determina o nível hierárquico do “termo” em relaç
 
 Repita a ação para “adicionar novos termos”, clicando novamente em “Criar Novo Termo”. “Taxonomias” também podem ser criadas a partir do “importador de vocabulário”. Consulte Importador de Vocabulário para saber mais.
 
+## Termos na página do item
+
+A partir da versão 1.1, quando a taxonomia é hierárquica, os termos de um item aparecem na página do item como uma lista aninhada, mostrando a hierarquia. Para isso, use a opção “Formatação HTML” como “Lista” no metadado de taxonomia (veja [Metadados](/pt-br/metadata.md)).
+
+## Página de capa do termo
+
+A partir da versão 1.2, assim como as coleções, cada termo pode ter uma **página de capa**. Com ela configurada, o link do termo abre uma página montada no editor de blocos, em vez da lista de itens do termo.
+
+## Taxonomias aplicadas a coleções (experimental)
+
+A partir da versão 1.0, é possível usar uma taxonomia para classificar as próprias coleções, por exemplo por instituição ou por tema:
+
+1. Na lista de taxonomias, crie uma taxonomia e, no campo **“Habilitado para tipos de post”**, marque “Coleções”. Prefira taxonomias sem hierarquia;
+2. Cadastre os termos;
+3. Nas configurações de cada coleção, aparece uma nova seção com os termos dessa taxonomia. Escolha os termos da coleção e salve;
+4. Na lista de coleções do painel, um filtro permite mostrar só as coleções ligadas a um termo.
+
+!>**Atenção**: Este recurso ainda é experimental.
+
 ## Editar taxonomias
 
 1. Acesse o “painel de controle” do WordPress; 
