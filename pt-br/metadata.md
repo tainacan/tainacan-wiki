@@ -87,7 +87,7 @@ Novas _“coleções”_ podem ser criadas também com um modelo de “_metadado
 
    **“Nome”**: Nome do _“Metadado”_, Por exemplo: _“Material do item”_, _“Estado de conservação”_, e etc.;
 
-   **“Descrição”**: Breve descrição, útil para descrever ou explicar como o _“metadado”_ deve ser preenchido. A descrição pode ser visualizada passando o cursor por sobre o ponto de interrogação, que fica ao lado do _“metadado”_, durante o preenchimento;
+   **“Descrição”**: Breve descrição, útil para descrever ou explicar como o _“metadado”_ deve ser preenchido. A descrição pode ser visualizada passando o cursor por sobre o ponto de interrogação, que fica ao lado do _“metadado”_, durante o preenchimento. Com a opção **“Descrição abaixo do nome”** marcada, ela aparece logo abaixo do nome do _“metadado”_;
 
    ![Acesse o painel de controle](_assets\images\descricao_metadado.png)
 
@@ -95,27 +95,31 @@ Novas _“coleções”_ podem ser criadas também com um modelo de “_metadado
 
    **“Status”**: Determina o nível de privacidade do _“metadado”_, ou seja, para informações sensíveis que não devem ficar disponíveis aos visitantes ou para um papel específico. Consulte[ ](https://tainacan.github.io/tainacan-wiki/#/pt-br/users)[Permissões de Usuários](https://tainacan.github.io/tainacan-wiki/#/pt-br/users) para saber mais detalhes;
 
-   ​ ■ “Visível para todos”: São exibidos junto com o “item”, a depender do nível de privacidade deste “item” e a “coleção” a qual pertence;
+   ​ ■ “Publicado” (visível para todos): São exibidos junto com o “item”, a depender do nível de privacidade deste “item” e a “coleção” a qual pertence;
 
-   ​ ■ “Visível apenas para editores”: São exibidos apenas para administradores, editores e moderadores da _“coleção”_. Consulte[ ](https://tainacan.github.io/tainacan-wiki/#/pt-br/users)[Permissões de Usuários](https://tainacan.github.io/tainacan-wiki/#/pt-br/users) para saber mais detalhes.
+   ​ ■ “Privado” (apenas você e aqueles com permissão podem ver): São exibidos apenas para administradores, editores e moderadores da _“coleção”_. Consulte[ ](https://tainacan.github.io/tainacan-wiki/#/pt-br/users)[Permissões de Usuários](https://tainacan.github.io/tainacan-wiki/#/pt-br/users) para saber mais detalhes.
 
-   **“Exibir na Listagem”**: Determina se o _“metadado”_ é apresentado por padrão na visualização dos itens:
+   **“Exibir na listagem”**: Determina se o _“metadado”_ é apresentado por padrão na visualização dos itens:
 
-   ​ ■ “Exibir por padrão”: O “metadado” é exibido por padrão na página de visualização da “coleção” (dependendo do tipo de visualização) e, na pré-visualização do “item”;
+   ​ ■ “Por padrão”: O “metadado” é exibido por padrão na página de visualização da “coleção” (dependendo do tipo de visualização) e, na pré-visualização do “item”;
 
-   ​ ■ “Não exibir por padrão”: O “metadado” não é exibido por padrão na visualização da “coleção”, mas, pode ser selecionado para exibição pelo usuário (dependendo do tipo de visualização), e exibido na pré-visualização do “item”;
+   ​ ■ “Opcional” (a escolha que vem marcada em um _“metadado”_ novo): O “metadado” não é exibido por padrão na visualização da “coleção”, mas, pode ser selecionado para exibição pelo usuário (dependendo do tipo de visualização), e exibido na pré-visualização do “item”;
 
-   ​ ■ “Nunca exibir”: O “metadado” não é exibido na visualização da “coleção” e, também não aparece como opção para seleção na página de visualização da “coleção”. O _“metadado”_ continua visível na visualização do _“item”_, altere o _“status do metadado”_ para mudar seu nível de privacidade.
+   ​ ■ “Nunca”: O “metadado” não é exibido na visualização da “coleção” e, também não aparece como opção para seleção na página de visualização da “coleção”. O _“metadado”_ continua visível na visualização do _“item”_, altere o _“status do metadado”_ para mudar seu nível de privacidade.
 
    **“Opções de preenchimento”**:
 
    ​ ■ “Obrigatório”: Determina se o preenchimento do “metadado” é obrigatório. Isso implica no envio do “item”, que não é permitido caso o campo de preenchimento deste “metadado” esteja vazio;
 
-   ​ ■ “Único ou Múltiplo”: Determina se o “metadado” permite a inserção de um único valor ou múltiplos valores, como, por exemplo, “metadados” sobre “Cor”, “Material” e etc;
+   ​ ■ “Permitir valores múltiplos”: Determina se o “metadado” permite a inserção de um único valor ou múltiplos valores, como, por exemplo, “metadados” sobre “Cor”, “Material” e etc;
 
-   ​ ■ “Valor Único”: Determina que o valor inserido no “metadado” não se repete em outros “itens” no repositório (para “metadados” criados a nível de repositório) ou na mesma “coleção” (para “metadados” criados a nível de “coleção”).
+   ​ ■ “Valor único entre os itens”: Determina que o valor inserido no “metadado” não se repete em outros “itens” no repositório (para “metadados” criados a nível de repositório) ou na mesma “coleção” (para “metadados” criados a nível de “coleção”).
 
-   **“URL Semântica”**: URL da descrição semântica do _“metadado”_. Configuração opcional;
+   **“URI Semântica”** (em “Opções avançadas do metadado”): URL da descrição semântica do _“metadado”_. Configuração opcional;
+
+   **“Formatação HTML”**: Para _“metadados”_ que aceitam múltiplos valores, a opção “Lista” exibe os valores como uma lista, um abaixo do outro, em vez de separados por “|” na mesma linha. Quando há apenas um valor, ele não é exibido como lista. Em _“metadados compostos”_ multivalorados, a lista é o padrão. Disponível a partir da versão 1.1;
+
+   **“Oferecer na busca avançada”**: Define como o _“metadado”_ aparece na busca avançada. “Por padrão” já o exibe como critério quando a busca avançada é aberta; “Opcional” o deixa disponível apenas na lista de metadados para escolher; “Nunca” o retira da busca avançada. As três opções existem a partir da versão 1.3;
 
    Dependendo do _“tipo de metadado”_, também existem opções específicas a serem configuradas. Consulte[ ](https://tainacan.github.io/tainacan-wiki/#/pt-br/metadata?id=tipos-de-metadados)[Tipos de metadados](https://tainacan.github.io/tainacan-wiki/#/pt-br/metadata?id=tipos-de-metadados) para mais detalhes.
 
@@ -131,9 +135,11 @@ Para _“metadados”_ de textos curtos e livres. Não permite a inserção de p
 
 ![Acesse o painel de controle](_assets\images\066.png)
 
-### Área de Texto
+### Texto longo
 
-Para _“metadados”_ de textos curtos e livres. Permite a inserção de parágrafos;
+Para _“metadados”_ de textos livres, mais longos. Permite a inserção de parágrafos;
+
+> Nota: A partir da versão 1.5, é possível usar texto formatado (negrito, itálico, listas e links). Para isso, ative “Permitir texto formatado em entradas de texto” nas Configurações do Tainacan (seção “Campos de entrada”) e marque “Usar editor de texto formatado” no próprio _“metadado”_. O mesmo vale para a descrição principal do _“item”_. No formulário público do bloco de Submissão de Itens, o campo continua sem formatação.
 
 ![Acesse o painel de controle](_assets\images\067.png)
 
@@ -153,13 +159,15 @@ Para _“metadados”_ que contenham apenas números. Este tipo de _“metadado�
 
 <iframe    width="560"    height="513"     src="https://www.youtube.com/embed/_hRrB6wVY7k" title="YouTube video player"    frameborder="0"    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"    allowfullscreen></iframe>
 
-### Lista de seleção
+### Seleção
 
-Para _“metadados”_ que possuem um pequeno conjunto de termos controlados. Diferentemente da _“taxonomia”_, os termos não viram link na página do _“item”_ e não possuem uma página própria;
+Para _“metadados”_ que possuem um pequeno conjunto de termos controlados. Diferentemente da _“taxonomia”_, os termos não viram link na página do _“item”_ e não possuem uma página própria. Até a versão 1.2, este tipo se chamava “Lista de seleção”;
 
 ​■**Configurações adicionais**:
 
 ​Os termos são adicionados no campo _“Opções”_. Para adicionar mais valores, basta escrever o termo e clicar no \*“Enter”**\*;**
+
+​“Tipo de entrada” (a partir da versão 1.3): define como as opções aparecem no preenchimento. “Lista de seleção” (lista suspensa, o padrão); “Botão radio”, que mostra botões de rádio quando o _“metadado”_ aceita um valor, ou caixas de seleção quando aceita vários; ou “Botões de seleção”, com as opções exibidas como botões;
 
 <iframe    width="560"    height="513"     src="https://www.youtube.com/embed/-UoNKi7KfBw" title="YouTube video player"    frameborder="0"    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"    allowfullscreen></iframe>
 
@@ -223,6 +231,8 @@ _“Metadados de Relacionamento”_ permitem fazer a conexão entre itens de uma
 
 3.Habilite _“permitir itens repetidos”_ para que um mesmo _“item”_ da _“coleção relacionada”_ seja atribuído como valor do _“metadado”_ em diferentes _“itens”_.
 
+4.Em _“Metadados do item relacionado exibidos”_, escolha os metadados do _“item relacionado”_ que devem aparecer. Assim, na página do _“item”_, o valor aparece como uma mini ficha do _“item relacionado”_, em vez de apenas o título. Disponível a partir da versão 1.1.
+
 <iframe
       width="560"
       height="513" 
@@ -271,7 +281,27 @@ Note que, ao usá-los:
 
 > **Nota:** Marcar a opção acima não faz com que itens _“já existentes”_ tenham seus valores deste _“metadado”_ automaticamente preenchidos. Para isso, é possível usar o método _“Copiar”_ da edição em massa, passando dados para o _“metadado tipo usuário”_, vindos do atributo _“Criado por”_, que equivale ao _“autor do item”_.
 
-Atualmente o Tainacan tem nove tipos de _“metadados por padrão”_, mas novos conjuntos[ ](https://tainacan.github.io/tainacan-wiki/#/dev/creating-metadata-type)[podem ser desenvolvidos](https://tainacan.github.io/tainacan-wiki/#/dev/creating-metadata-type) de acordo com a necessidade individual de cada instalação e/ou adicionados ao core do Tainacan. Consulte o artigo sobre o[ ](https://tainacan.github.io/tainacan-wiki/#/dev/)[Desenvolvimento do Plugin](https://tainacan.github.io/tainacan-wiki/#/dev/) para saber mais.
+### GeoCoordenada (Geolocalização)
+
+Disponível a partir da versão 0.20, o _“metadado”_ do tipo _“GeoCoordenada”_ guarda coordenadas geográficas (latitude e longitude) e as exibe em um mapa. É ele que permite usar o modo de visualização _“Mapa”_ na _“coleção”_.
+
+​■**Configurações adicionais:**
+
+● **Provedor de camadas do mapa**: endereço do serviço que fornece o mapa. Vem preenchido com o OpenStreetMap, que é o recomendado;
+
+● **Atribuição**: crédito exibido sobre o mapa. Vem preenchido com o crédito do OpenStreetMap;
+
+● **Zoom inicial** e **Zoom máximo** do mapa, de 0 a 21.
+
+​■**Preenchimento:**
+
+No formulário do _“item”_, cada _“metadado”_ de _“GeoCoordenada”_ exibe um mapa. Para marcar um ponto, clique no mapa ou posicione o cursor azul e clique no botão de adicionar, no canto superior direito. Um marcador pode ser arrastado para mudar de lugar ou removido pelo botão no seu canto. O _“metadado”_ pode aceitar múltiplos valores (vários pontos), exceto quando é filho de um _“metadado composto”_, caso em que o pai é que pode ser multivalorado.
+
+​■**Exibição:**
+
+Na página pública do _“item”_, os valores aparecem em um mapa com marcadores. Nas listas do painel administrativo, aparecem apenas as coordenadas. Para usar o modo de visualização _“Mapa”_, o _“metadado”_ precisa estar ativo e, de preferência, configurado como “Por padrão” em “Exibir na listagem”.
+
+Na versão 1.5, o Tainacan oferece onze tipos de _“metadados”_: Texto simples, Texto longo, Data, Numérico, Seleção, Relacionamento, Taxonomia, Composto, Usuário, GeoCoordenada e URL. Novos tipos[ ](https://tainacan.github.io/tainacan-wiki/#/dev/creating-metadata-type)[podem ser desenvolvidos](https://tainacan.github.io/tainacan-wiki/#/dev/creating-metadata-type) de acordo com a necessidade individual de cada instalação e/ou adicionados ao core do Tainacan. Consulte o artigo sobre o[ ](https://tainacan.github.io/tainacan-wiki/#/dev/)[Desenvolvimento do Plugin](https://tainacan.github.io/tainacan-wiki/#/dev/) para saber mais.
 
 ## Editar Metadados
 
