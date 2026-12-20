@@ -16,6 +16,8 @@
   - [Metadados](pt-br/metadata.md 'O que são e como gerenciar Metadados no Tainacan  - Tainacan Wiki')
   - [Seções de Metadados](pt-br/metadata-sections.md 'O que são e como gerenciar as Seções de Metadados no Tainacan  - Tainacan Wiki')
   - [Filtros](pt-br/filters.md 'O que são e como gerenciar Filtros no Tainacan  - Tainacan Wiki')
+  - [Busca e Busca Avançada](pt-br/search.md 'Como usar a busca textual e a busca avançada no Tainacan - Tainacan Wiki')
+  - [Modos de Visualização](pt-br/view-modes.md 'Os modos de visualização das listas de itens no Tainacan - Tainacan Wiki')
   - [Taxonomias](pt-br/taxonomies.md 'O que são e como gerenciar Taxonomias no Tainacan  - Tainacan Wiki')
   - [Atividades](pt-br/activities.md 'O que são e como usar Atividades - ou Logs - no Tainacan  - Tainacan Wiki')
   - [Importadores](pt-br/importers.md 'O que são e como usar Importadores no Tainacan - Tainacan Wiki')

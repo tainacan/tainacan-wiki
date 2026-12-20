@@ -72,6 +72,28 @@ Como mencionado, todos os arquivos utilizados no Tainacan ficam armazenados na _
 
 ---
 
+## Conteúdo extraído do documento
+
+Quando a opção “Extração de conteúdo PDF” está ativa nas Configurações (veja [Indexação de PDF](/pt-br/indexing-pdf.md)), o Tainacan extrai o texto do documento do item para a busca. A partir da versão 1.2, esse texto pode ser conferido e corrigido. Para isso, ative também a opção “Edição de conteúdo do documento” nas configurações da coleção, em “Opções do formulário de edição de item”. Depois:
+
+1. No formulário de edição do item, clique no botão **“Conteúdo do documento”**, ao lado dos ícones de editar e remover o documento;
+2. Na janela que abre, corrija o texto extraído e salve;
+3. Se preferir, use o botão da janela para pedir uma nova extração e confira o resultado.
+
+> Nota: A extração não faz reconhecimento de caracteres (OCR). PDFs que são apenas imagens digitalizadas podem não ter texto extraído.
+
+## Texto alternativo gerado com IA
+
+A partir da versão 1.2, o Tainacan pode gerar o texto alternativo (alt) das imagens com inteligência artificial, usando o plugin de IA do próprio WordPress. É preciso:
+
+- WordPress 7.0 ou superior, com o plugin de IA instalado;
+- Um conector de IA com um modelo capaz de ler imagens, configurado em “Configurações” → “Conexões”;
+- A geração de texto alternativo ativada em “Configurações” → “IA”, no WordPress.
+
+Com isso, no formulário do item, abaixo do campo “Texto alternativo”, aparece o botão **“Gerar com IA”**. Documentos e anexos têm a mesma opção na biblioteca de mídia do WordPress.
+
+!>**Atenção**: A imagem é enviada ao servidor que roda o modelo de IA, mesmo que o item seja privado.
+
 ## Inserir imagem ao item
 
 As imagens podem ser inseridas diretamente ao item, sem que antes sejam adicionadas a Biblioteca de mídia. Existem três formas de realizar essa ação:
