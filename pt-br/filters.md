@@ -113,7 +113,7 @@ A partir da versão 0.21.7, o filtro de **Intersecção** (“Intersecção de d
 
   3. *“Filtros a nível de Repositório”*:
 
-      ○ Clique em “Filtros do Repositório” para configurar “filtros” que serão herdados por todas as “coleções”. Devem ser pensados para permitir a navegação a partir de informações globais com vocabulários objetivos. Por exemplo: “Tipo de arquivo”, “Data do registro do item”, “Estado de Conservação” e etc.).
+      ○ No cartão “Repositório” da tela inicial (ou no menu lateral “Repositório”), clique em “Filtros” para configurar “filtros” que serão herdados por todas as “coleções”. Devem ser pensados para permitir a navegação a partir de informações globais com vocabulários objetivos. Por exemplo: “Tipo de arquivo”, “Data do registro do item”, “Estado de Conservação” e etc.).
 
       ![Acesse o painel de controle](\_assets\images\Acessar_Filtros_Repositorio.png)
 
@@ -125,7 +125,7 @@ A partir da versão 0.21.7, o filtro de **Intersecção** (“Intersecção de d
 
       ![Acesse o painel de controle](\_assets\images\Selecao_Colecao.png)
 
-      I. Na barra superior da “coleção” selecionada, clique em “Filtros”;
+      I. No menu lateral da “coleção” selecionada, clique em “Filtros”;
 
       ![Acesse o painel de controle](\_assets\images\Acessar_Filtros_Colecao.png)
 
@@ -144,7 +144,7 @@ Não existe diferença no processo de criação de *“filtros no nível reposit
 
    ![Acesse o painel de controle](\_assets\images\Criar_FIltro_Repositorio_Metadados_Disponiveis.png)
 
-  2. Selecione e arraste para a esquerda um *“metadado”* para a criação do *“filtro”*:
+  2. Clique no *“metadado”* ou arraste-o para a esquerda para criar o *“filtro”*. Se a lista for longa, use a busca no topo de *“Metadados disponíveis”*:
 
      I. Será exibida uma tela para você escolher o “tipo do filtro”. Os “tipos de filtros” variam conforme os “tipos de metadados”. Consulte os Tipos de Filtros disponíveis ou Tipos de Metadados para saber mais;
 
@@ -159,7 +159,7 @@ Não existe diferença no processo de criação de *“filtros no nível reposit
      - Nomeie o *“filtro”* (por padrão o *“nome do filtro”* é igual ao seu respectivo *“metadado”*); 
      - Crie uma descrição para o *“filtro”*; 
      - Defina o *“status do filtro”* entre: 
-       - **“Público”**: o filtro aparece para todos na visualização da *“coleção”*; 
+       - **“Publicado”**: o filtro aparece para todos na visualização da *“coleção”*; 
        - **“Privado”**: o filtro aparece somente para editores da *“coleção”*, na visualização da coleção a partir do *“painel administrativo”*. 
 
      > **Nota:** As configurações disponíveis para cada *“filtro”* criado variam conforme o *“tipo de filtro”* e *“tipo de metadado”*. Em caso de dúvidas, clique no *“ícone interrogação”* para saber mais. 
@@ -200,7 +200,7 @@ Na mesma versão vieram duas opções que combinam bem com os *“filtros”* ho
 
 ### Nível Repositório:
 
-● Se estiver na tela inicial do Tainacan, clique em “Filtros do Repositório” ou, se estiver na página de “coleções”, na barra lateral, clique em “Filtros”:
+● No cartão “Repositório” da tela inicial do Tainacan (ou no menu lateral “Repositório”), clique em “Filtros”:
 
 ■Identifique o *“filtro”* que deseja alterar; 
 
@@ -212,7 +212,7 @@ Na mesma versão vieram duas opções que combinam bem com os *“filtros”* ho
 
 > · **Nota**:
 >
-> ○ Só é possível editar o “Título”, “Descrição” e “Status” de filtros existentes;
+> ○ Em filtros existentes, é possível alterar o “Nome”, a “Descrição”, o “Status” e as opções do tipo de filtro, mas não o próprio tipo;
 >
 > ○ Para alterar o tipo de um “filtro” é necessário deletar o filtro existente, e criar um novo com as configurações desejadas.
 
@@ -235,7 +235,7 @@ Na mesma versão vieram duas opções que combinam bem com os *“filtros”* ho
 >
 > “Filtros desabilitados”* não serão exibidos na visualização da coleção. 
 
-● Na barra superior da “coleção” selecionada, clique em “Filtros”:
+● No menu lateral da “coleção” selecionada, clique em “Filtros”:
 
 ■ Identifique o “filtro” que deseja alterar;
 
@@ -270,7 +270,7 @@ Na mesma versão vieram duas opções que combinam bem com os *“filtros”* ho
 
 ### Nível Repositório
 
-1. Se estiver na tela inicial do Tainacan, clique em *“Filtros do Repositório”* ou, se estiver na página de *“coleções”*, na barra lateral, clique em *“Filtros”***:** 
+1. No cartão *“Repositório”* da tela inicial do Tainacan (ou no menu lateral *“Repositório”*), clique em *“Filtros”***:** 
    1. Identifique o *“filtro”* que deseja excluir; 
    2. Clique no *“ícone lixeira”* localizado próximo ao título do *“filtro”.* 
 
@@ -285,7 +285,7 @@ Na mesma versão vieram duas opções que combinam bem com os *“filtros”* ho
 
 ### Nível Coleção
 
-1. Na barra superior da *“coleção”* selecionada, clique em *“Filtros”***:** 
+1. No menu lateral da *“coleção”* selecionada, clique em *“Filtros”***:** 
    1. Identifique o *“filtro”* que deseja alterar; 
    2. Clique no *“ícone lixeira”* localizado próximo ao título do *“filtro”*
 

@@ -54,7 +54,7 @@ Novas _“coleções”_ podem ser criadas também com um modelo de “_metadado
 
    ![Acesse o painel de controle](_assets\images\051.png)
 
-3. Clique em _“Metadados do Repositório”_;
+3. No cartão _“Repositório”_ (ou no menu lateral _“Repositório”_), clique em _“Metadados”_;
 
    ![Acesse o painel de controle](_assets\images\070.png)
 
@@ -75,13 +75,13 @@ Novas _“coleções”_ podem ser criadas também com um modelo de “_metadado
 
 3. Crie uma _“coleção”_ como apresentado no tópico "_Criar Coleções_";
 
-4. Acesse a _“coleção”_ criada e clique em _“Metadados”;_
+4. Acesse a _“coleção”_ criada e clique em _“Metadados”_, no menu lateral da _“coleção”_;
 
    ![Acesse o painel de controle](_assets\images\064.png)
 
 5. Para _“criar um novo metadado”_, basta clicar no _“metadado”_ e ele aparecerá por último na listagem do lado esquerdo. Você também pode usar o recurso de arrastar e soltar, que permite a _“ordenação do metadado”_ durante sua criação. Consulte[ ](https://tainacan.github.io/tainacan-wiki/#/pt-br/metadata?id=tipos-de-metadados)[Tipos de metadados](https://tainacan.github.io/tainacan-wiki/#/pt-br/metadata?id=tipos-de-metadados) para saber o _“metadado”_ mais adequado para cada tipo de informação;
 
-6. Cada _“metadado”_ criado tem um conjunto de configurações e funções individuais para configuração. Abaixo, descrevemos as funções gerais que podem ser configuradas em praticamente todos os _“metadados”_. Consulte a área de metadados para aprender a usar configurações específicas (linkar);
+6. Cada _“metadado”_ criado tem um conjunto de configurações e funções individuais para configuração. As configurações abrem numa janela. Abaixo, descrevemos as funções gerais que podem ser configuradas em praticamente todos os _“metadados”_. Consulte a área de metadados para aprender a usar configurações específicas (linkar);
 
    ![Acesse o painel de controle](_assets\images\071.png)
 
@@ -91,7 +91,7 @@ Novas _“coleções”_ podem ser criadas também com um modelo de “_metadado
 
    ![Acesse o painel de controle](_assets\images\descricao_metadado.png)
 
-   **“Placeholder (espaço reservado)”**: Campo usado por _metadados_ com campo de texto para dar uma curta instrução de preenchimento. Por exemplo: _"Digite aqui o nome completo..."_.
+   **“Placeholder”**: Campo usado por _metadados_ com campo de texto para dar uma curta instrução de preenchimento. Por exemplo: _"Digite aqui o nome completo..."_.
 
    **“Status”**: Determina o nível de privacidade do _“metadado”_, ou seja, para informações sensíveis que não devem ficar disponíveis aos visitantes ou para um papel específico. Consulte[ ](https://tainacan.github.io/tainacan-wiki/#/pt-br/users)[Permissões de Usuários](https://tainacan.github.io/tainacan-wiki/#/pt-br/users) para saber mais detalhes;
 
@@ -193,19 +193,19 @@ Para _“metadados”_ que possuem um pequeno conjunto de termos controlados. Di
 
 ![Acesse o painel de controle](_assets\images\077.png)
 
-​■**Entrada do tipo** **“Tag input”**:
+​■**Entrada do tipo** **“Entrada de Etiquetas”**:
 
 Neste tipo de entrada, é oferecido ao usuário somente uma caixa de busca. Os termos podem ser explorados por meio de digitação e busca;
 
 <iframe    width="560"    height="513"     src="https://www.youtube.com/embed/RUaAFqM_XmE" title="YouTube video player"    frameborder="0"    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"    allowfullscreen></iframe>
 
-■**Entrada do tipo** **"Checkbox”:**
+■**Entrada do tipo** **“Caixa de seleção”:**
 
 Este tipo de entrada ajuda o usuário a saber quais são os termos disponíveis para escolha em uma determinada _“Taxonomia”_. Os termos podem ser explorados em ordem alfabética ou por meio de digitação e busca;
 
 <iframe    width="560"    height="513"     src="https://www.youtube.com/embed/6-3nRtvMvXQ" title="YouTube video player"    frameborder="0"    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"    allowfullscreen></iframe>
 
-5.Marque a opção _“Lista de opções sempre visível”_ se você está exibindo uma lista de caixa de seleção ou entrada de rádio e deseja que, durante o preenchimento, a lista de opções esteja sempre visível. Esta opção só está disponível para a entrada do tipo _“Checkbox”;_
+5.Marque a opção _“Lista de opções sempre visível”_ se você está exibindo uma lista de caixa de seleção ou entrada de rádio e deseja que, durante o preenchimento, a lista de opções esteja sempre visível. Esta opção só está disponível para a entrada do tipo _“Caixa de seleção”;_
 
 ![Acesse o painel de controle](_assets\images\080.png)
 
@@ -213,9 +213,9 @@ Este tipo de entrada ajuda o usuário a saber quais são os termos disponíveis 
 
 ![Acesse o painel de controle](_assets\images\081.png)
 
-■**“Link filtrado para a coleção”**
+■**“Link filtrado pela coleção atual”** e **“Link filtrado por coleções”**
 
-Os termos de _“Taxonomia”_ se transformam em itens na página do _“Item”_. Isto dá ao usuário a possibilidade de visitar uma faceta ou recorte do acervo. Por exemplo: em uma ficha de uma moeda de ouro, ao clicar no link referente ao termo _"ouro"_ o visitante terá acesso a todos os _“itens”_ que foram classificados com o mesmo material. Como uma _“Taxonomia”_ pode ser compartilhada entre diferentes _“coleções”_ no Tainacan, você pode configurar se o link do _“item”_ vai dar acesso a itens de outras coleções ou somente da coleção em que o item está inserido.
+Os termos de _“Taxonomia”_ se transformam em itens na página do _“Item”_. Isto dá ao usuário a possibilidade de visitar uma faceta ou recorte do acervo. Por exemplo: em uma ficha de uma moeda de ouro, ao clicar no link referente ao termo _"ouro"_ o visitante terá acesso a todos os _“itens”_ que foram classificados com o mesmo material. Como uma _“Taxonomia”_ pode ser compartilhada entre diferentes _“coleções”_ no Tainacan, você pode configurar se o link do _“item”_ vai dar acesso a itens de outras coleções ou somente da coleção em que o item está inserido: _“Link filtrado pela coleção atual”_ limita o link à coleção do _“item”_, e _“Link filtrado por coleções”_ permite escolher uma ou mais coleções.
 
 ![Acesse o painel de controle](_assets\images\082.png)
 
@@ -317,7 +317,7 @@ Como detalhado na seção de criação de metadados, os _“metadados”_ podem 
 
    ![Acesse o painel de controle](_assets\images\051.png)
 
-3. Clique em _"Metadados de Repositório"_ (metadados que são herdados por todas as coleções);
+3. No cartão _“Repositório”_ (ou no menu lateral _“Repositório”_), clique em _“Metadados”_ (metadados que são herdados por todas as coleções);
 
    ![Acesse o painel de controle](_assets\images\085.png)
 
@@ -341,11 +341,11 @@ Como detalhado na seção de criação de metadados, os _“metadados”_ podem 
 
    ![Acesse o painel de controle](_assets\images\051.png)
 
-3. Clique na _“coleção”_ que você deseja editar;
+3. No cartão da _“coleção”_ que você deseja editar, clique em _“Lista de itens”_;
 
    ![Acesse o painel de controle](_assets\images\087.png)
 
-4. Clique em _“metadados”_;
+4. Clique em _“Metadados”_, no menu lateral da _“coleção”_;
 
 ![Acesse o painel de controle](_assets\images\088.png)
 
@@ -367,7 +367,7 @@ Excluir _“Metadados a nível de Repositório”_:
 
    ![Acesse o painel de controle](_assets\images\051.png)
 
-3. Clique em _"Metadados de Repositório"_ (metadados que são herdados por todas as coleções);
+3. No cartão _“Repositório”_ (ou no menu lateral _“Repositório”_), clique em _“Metadados”_ (metadados que são herdados por todas as coleções);
 
    ![Acesse o painel de controle](_assets\images\085.png)
 
@@ -375,7 +375,7 @@ Excluir _“Metadados a nível de Repositório”_:
 
    ![Acesse o painel de controle](_assets\images\090.png)
 
-!>**Atenção**: Ao clicar no _“ícone de lixeira”_, o metadado é excluído imediatamente. Esta operação não poderá ser desfeita. A exclusão de _“metadados a nível de repositório”_ afetam **todos** os dados já preenchidos e informações em _“itens”_ que já foram criados em todo o repositório. Antes da exclusão do _“metadado”_, recomenda-se que este seja somente desabilitado (até que haja certeza de que a exclusão não implicará na perda de informações). Exclua o _“metadado”_ somente se tiver certeza de que não haverá perdas graves de informação. Consulte [Registro de atividades](/pt-br/activities) para saber mais.
+!>**Atenção**: Ao clicar no _“ícone de lixeira”_, o Tainacan pergunta se você deseja excluir permanentemente o metadado. Depois de confirmar, ele sai da lista, e a interface não oferece um jeito de desfazer a exclusão. A exclusão de _“metadados a nível de repositório”_ afetam **todos** os dados já preenchidos e informações em _“itens”_ que já foram criados em todo o repositório. Antes da exclusão do _“metadado”_, recomenda-se que este seja somente desabilitado (até que haja certeza de que a exclusão não implicará na perda de informações). Exclua o _“metadado”_ somente se tiver certeza de que não haverá perdas graves de informação. Consulte [Registro de atividades](/pt-br/activities) para saber mais.
 
 ### Excluir Metadados a nível de _“Coleções”_
 
@@ -387,11 +387,11 @@ Excluir _“Metadados a nível de Repositório”_:
 
    ![Acesse o painel de controle](_assets\images\051.png)
 
-3. Clique na _“coleção”_ que você deseja editar;
+3. No cartão da _“coleção”_ que você deseja editar, clique em _“Lista de itens”_;
 
    ![Acesse o painel de controle](_assets\images\087.png)
 
-4. Clique em _“metadados”;_
+4. Clique em _“Metadados”_, no menu lateral da _“coleção”_;
 
    ![Acesse o painel de controle](_assets\images\088.png)
 
