@@ -10,6 +10,7 @@ Os seguintes comandos para o WP-CLI são suportados pelo Tainacan:
     wp tainacan move-attachments-to-items-folder
     wp tainacan collection
     wp tainacan index-content
+    wp tainacan logs
     wp tainacan control-metadata
 ```
 
@@ -92,3 +93,16 @@ Exemplo:
 ```
 wp tainacan control-metadata --collection=all --recreate-control-metadata-definitions
 ```
+
+### wp tainacan logs migrate
+Disponível a partir da versão 1.1. Copia os registros de atividades (logs) antigos, guardados na tabela de posts do WordPress, para a tabela própria de logs do Tainacan. Pode ser executado mais de uma vez com segurança, porque os registros já migrados são pulados. Veja [Atividades](/pt-br/activities.md#migração-dos-registros-antigos).
+
+### wp tainacan logs purge-deprecated
+Apaga os registros antigos que ficaram na tabela de posts. Rode somente depois de conferir que a migração deu certo e de fazer uma cópia de segurança do banco de dados, porque a remoção é definitiva. Para confirmar o nome exato do subcomando na sua versão, use `wp help tainacan logs`.
+
+Exemplo:
+```
+wp tainacan logs migrate
+wp tainacan logs purge-deprecated
+```
+

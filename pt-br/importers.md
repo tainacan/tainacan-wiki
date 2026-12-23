@@ -69,6 +69,10 @@ e. **“special_comment_status”**: permite que o usuário informe se os “ite
 
 ○ **“closed”** (fechado para comentários).
 
+f. **“special_item_author”** (a partir da versão 0.21.12): informa o autor do “item”, pelo nome de usuário (login) do WordPress;
+
+g. **“special_item_slug”** (a partir da versão 0.21.12): informa o slug do “item”, a parte do endereço (URL) que o identifica. Se o valor já existir, o Tainacan acrescenta “-2”, “-3” e assim por diante.
+
 > **Nota**: Se nas configurações da “coleção” não estiver habilitada a função “Permitir comentários”, não será possível um usuário fazer comentários num “item”, por mais que ele tenha sido importado utilizando o valor “open” para esta coluna especial.
 
 **Exemplo**:
@@ -101,6 +105,8 @@ Um arquivo, Uma imagem, Um áudio, file:http://example.com/image.jpg | file:http
 Um vídeo do youtube, Um objeto externo, url:http://youtube.com/?w=123456
 Um texto,text:This is a sample text
 ```
+
+> **Nota**: A partir da versão 0.21.12, links diretos de arquivos do Google Drive também são aceitos como URL. O arquivo precisa estar acessível para quem tem o link.
 
 Os valores para “special_attachments” são apenas uma lista de arquivos. Se você deseja adicionar muitos anexos, use o caractere separador que você definiu na opção de “separador de células multivaloradas” do seu arquivo “.csv”. Nos dois casos, você pode apontar um arquivo usando uma “URL”, ou apenas o nome do arquivo. Para apontar o nome do arquivo, você deve configurar essa opção para o Tainacan localizar os arquivos no seu servidor. Você pode enviar eles diretamente (via FTP, por exemplo) e o Tainacan irá adicioná-los aos seus “itens”.
 
@@ -243,6 +249,8 @@ Nome,Assunto|taxonomy|multiple|required,Número de Registro|numeric|required|col
 
 9. Clique em “Próximo”;
 
+   > Nota: A partir da versão 1.4, o arquivo “.csv” enviado é apagado do servidor automaticamente quando o processo de importação termina ou falha.
+
    ![Acesse o painel de controle](_assets\images\Importador_CSV_Proximo.png)
 
 10. Na tela “Mapeamento de Metadados” é possível realizar o processo de-para entre os “metadados” previamente configurados no “.csv”;
@@ -375,6 +383,22 @@ Uma vez terminada a criação do seu arquivo “.csv” com os termos desejados,
 9. Você será redirecionado para a tela de “Atividades do Repositório”, onde poderá acompanhar o andamento do “processo de importação”. Esta tela exibe todos os “processos de importação” já realizados nesta instalação, do mais recente para o mais antigo. Quando o processo for concluído, serão exibidos o “arquivo de registro” e, em caso de erros, o “arquivo de registro de erros;
 
 10. Uma vez terminado com sucesso o “processo de importação do vocabulário”, vá para a seção de “Taxonomias” e revise se a “Taxonomia” e os “Termos” foram importados como o esperado.
+
+## Importador OAI-PMH
+
+A partir da versão 1.5.2, o importador **OAI-PMH** deixou de ser experimental. Ele traz para uma _“coleção”_ do Tainacan os registros de outro repositório que ofereça o protocolo [OAI-PMH](/pt-br/oai-pmh.md), como DSpace, Omeka ou outra instalação do Tainacan. Cada registro vira um _“item”_ da _“coleção”_ escolhida.
+
+1. Em Repositório → Importadores, escolha **OAI-PMH** (“Importar itens de uma fonte de dados OAI-PMH”);
+2. Escolha a _“coleção”_ de destino, como no importador CSV, e informe o URL base do provedor de dados OAI-PMH, começando com `http://` ou `https://`;
+3. Em **“Registros a serem importados”**, escolha:
+   - **“Um conjunto”**: importa só um conjunto (set). Preencha **“Definição do conjunto”** com o valor do argumento `set` de um endereço `ListRecords`, ou cole um endereço que contenha `set=`;
+   - **“O repositório completo”**: importa todos os registros. Cada conjunto vira um termo de uma _“taxonomia”_ “Conjuntos OAI-PMH”, guardado num _“metadado”_ de valores múltiplos da _“coleção”_;
+4. Na tela de mapeamento, relacione os 15 elementos do Dublin Core e o “Identificador OAI-PMH” aos _“metadados”_ da _“coleção”_. O botão “Criar metadado” cria um _“metadado”_ de texto com valores múltiplos, com o nome do elemento Dublin Core;
+5. Inicie a importação. O andamento aparece em Processos.
+
+> Nota: Valores repetidos de um elemento Dublin Core são mantidos quando o _“metadado”_ de destino aceita valores múltiplos. Num _“metadado”_ de valor único, fica o primeiro valor e os demais são registrados no relatório da importação. Registros apagados e registros sem Dublin Core são ignorados.
+
+> Nota: Cada _“item”_ guarda o seu identificador OAI e a execução que o criou, para que páginas lidas de novo não gerem duplicados. O importador só aceita o formato `oai_dc`, não cria uma _“coleção”_ por conjunto, não atualiza _“itens”_ numa segunda execução e não filtra por período.
 
 ## Importador teste
 
