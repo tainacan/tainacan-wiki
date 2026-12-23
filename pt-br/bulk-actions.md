@@ -14,27 +14,27 @@ A criação de “itens em massa” é diferente da “importação de itens” 
 
 1. Acesse o painel de controle do *WordPress*;
 
-    ![Acesse o painel de controle](\_assets\images\Painel_Adm_WordPress.png)
+    ![Acesse o painel de controle](_assets/images/Painel_Adm_WordPress.png)
 
 2. Na barra lateral esquerda, clique em Tainacan;
 
-    ![Acesse o painel de controle](\_assets\images\Painel_Acesso_Tainacan.png)
+    ![Acesse o painel de controle](_assets/images/Painel_Acesso_Tainacan.png)
 
-3. Selecione a “Coleção” que deseja para a criação dos “itens”;
+3. Na seção “Coleções”, clique em “Lista de itens” no cartão da “coleção” em que deseja criar os “itens”;
 
-    ![Acesse o painel de controle](\_assets\images\Selecao_Colecao.png)
+    ![Acesse o painel de controle](_assets/images/Selecao_Colecao.png)
 
-4. Clique em “Adicionar novo” e selecione a opção “Adicionar itens em massa”;
+4. Clique em “Adiciona novo(a)” e selecione a opção “Adicionar itens em massa”;
 
-    ![Acesse o painel de controle](\_assets\images\Adicionar_novo_Itens_Massa.png)
+    ![Acesse o painel de controle](_assets/images/Adicionar_novo_Itens_Massa.png)
 
 5. Clique ou arraste a mídia dos “itens” que deseja criar para o campo de “Envio de documentos”;
 
-    ![Acesse o painel de controle](\_assets\images\Itens_em_masas_Envio_arquivos.png)
+    ![Acesse o painel de controle](_assets/images/Itens_em_masas_Envio_arquivos.png)
 
-6. Os arquivos selecionados serão enviados automaticamente e o progresso de upload pode ser acompanhado em tempo real;
+6. Os arquivos selecionados serão enviados automaticamente e o progresso de upload pode ser acompanhado em tempo real. Ao fim, aparece o aviso “Processo concluído”. Cada arquivo enviado já cria um “item”, com status de rascunho até que seja editado;
 
-    ![Acesse o painel de controle](\_assets\images\Itensemmassaconcluidouploadarquivos.png)
+    ![Acesse o painel de controle](_assets/images/Itensemmassaconcluidouploadarquivos.png)
 
     > [!TIP] Novos arquivos de mídia podem ser adicionados a qualquer momento nesta mesma tela durante o processo de envio de documentos;
 
@@ -48,65 +48,67 @@ A criação de “itens em massa” é diferente da “importação de itens” 
 
 !>Atenção: Todos os valores inseridos via edição em massa são atribuídos a todos os “itens” criados em massa.
 
-![Acesse o painel de controle](\_assets\images\Itensemmassacomandosfinais.png)
+![Acesse o painel de controle](_assets/images/Itensemmassacomandosfinais.png)
 
 ### Editar Itens em Massa
 
-1. Selecione a “Coleção” que contém os “itens” que deseja editar;
+1. Na seção “Coleções”, clique em “Lista de itens” no cartão da “coleção” que contém os “itens” que deseja editar;
 
-   ![Acesse o painel de controle](\_assets\images\Selecao_Colecao.png)
+   ![Acesse o painel de controle](_assets/images/Selecao_Colecao.png)
 
 2. Clique na “caixa de seleção” (localizada à esquerda das miniaturas dos itens) de cada um que deseja editar, ou clique em “Selecionar todos os itens na página”;
 
-   ● Se desejar, também é possível selecionar todos os itens da coleção. Para isso, primeiro clique em “Selecionar todos os itens na página” e então clique em “Selecionar todos”.
+   ● Se desejar, também é possível selecionar todos os itens da coleção. Para isso, primeiro clique em “Selecionar todos os itens na página” e então clique em “Selecione todos N itens” (o número muda conforme a seleção). Essa opção só aparece quando há mais itens do que cabem na página.
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_Massa_Editar_Itens_selecao.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_Massa_Editar_Itens_selecao.png)
 
-  3. À direita, clique em “Ações para seleção”;
+   ![Opção para selecionar todos os itens da coleção](_assets/images/Acoes_em_massa_selecionar_todos.png)
 
-     ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_Acoes_para_selecao.png)
+  3. À direita, clique em “Ações para a seleção”;
+
+     ![Acesse o painel de controle](_assets/images/Acoes_em_massa_Acoes_para_selecao.png)
 
   4. Selecione “Editar itens selecionados em massa”;
 
-     ![Acesse o painel de controle](\_assets\images\editaritensselecionadosemmassa.png)
+     ![Acesse o painel de controle](_assets/images/editaritensselecionadosemmassa.png)
 
   5. Selecione o “metadado” que deseja editar na janela exibida;
 
-     ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_selecionar_metadado.png)
+     ![Acesse o painel de controle](_assets/images/Acoes_em_massa_selecionar_metadado.png)
 
-6. Em seguida, com base nas opções e configurações do “metadado”, selecione uma ação:
+6. Em seguida, selecione uma ação. As ações oferecidas dependem do “metadado”: um metadado com a configuração “Permitir valores múltiplos” habilitada oferece todas as ações abaixo; um metadado simples oferece apenas “Atribuir novo valor”, “Limpar valores” e “Copiar valor de”. Depois de escolhidos, o metadado e a ação ficam travados; para trocá-los, cancele o critério:
 
    ○ **“Adicionar valor”**: Para acrescentar um novo valor a um “metadado” com a configuração “Permitir valores múltiplos” habilitada;
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_adicionar_valor.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_adicionar_valor.png)
 
    ○ **“Atribuir novo valor”**: Para adicionar um novo valor ao “metadado”.
 
    I. Se houver valores para os “itens” selecionados, eles serão substituídos pelo novo valor;
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_atribuir_novo_valor.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_atribuir_novo_valor.png)
 
    ○ **“Substituir valor”**: Para alterar um valor já existente por outro;
 
    I. Será exibido um campo para selecionar o valor a ser substituído e outro campo será exibido para a inserção do novo valor.
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_substituir_valor.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_substituir_valor.png)
 
    ○ **“Remover um valor”**: Para remover um valor específico em um metadado com a configuração “Permitir valores múltiplos" habilitada;
 
    I. Um campo para selecionar o valor a ser removido será exibido à direita.
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_remover_um_valor.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_remover_um_valor.png)
 
    ○ **“Limpar valores”**: Para remover todos os valores de um “metadado”;
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_limpar_valores.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_limpar_valores.png)
 
-   ○ **“Copiar valor”**: Para fazer uma cópia dos valores a partir de um outro “metadado do item”;
+   ○ **“Copiar valor de”**: Para fazer uma cópia dos valores a partir de um outro “metadado do item”. Esta ação só aparece quando a coleção tem outro metadado do mesmo tipo;
 
    I. Será exibido um campo para selecionar o “metadado” do qual o valor será copiado. Importante ressaltar que os “tipos dos metadados” de origem e destino devem ser iguais. A tabela seguinte mostra as restrições entre as configurações dos “metadados” para que se possa realizar a cópia.
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_copiar_valor.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_copiar_valor.png)
 
    | Metadado destino                  | Metadado origem                   | É possível copiar |
    | --------------------------------- | --------------------------------- | ----------------- |
@@ -120,99 +122,107 @@ A criação de “itens em massa” é diferente da “importação de itens” 
    | Filho Simples (metadado composto) | Simples                           | Não               |
    | Filho Simples (metadado composto) | Múltiplo                          | Não               |
 
-7. Ao concluir a configuração das alterações desejadas, clique no botão de “play” à direita para executar a ação;
+7. Ao concluir a configuração da alteração, clique no botão de confirmar (o sinal de visto no círculo, à direita) para adicionar o critério à fila. Ele ainda não executa a ação;
 
-   ● Ou clique no “ícone de cancelar” para cancelar a ação;
+   ● Ou clique no “ícone de cancelar”, ao lado, para descartar o critério;
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_botao_play.png)
+   ● Para fazer mais de uma alteração de uma vez, clique em “Novo critério de edição em massa” e repita os passos 5 a 7;
 
-8. Clique em “Concluir” quando concluir as ações desejadas.
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_botao_play.png)
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_botao_concluir.png)
+8. Clique em “Aplicar para N itens” (o número muda conforme a seleção) para executar as alterações. A edição é adicionada à fila de processos, e o link “Ver processos” mostra o andamento.
+
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_botao_concluir.png)
 
    > **Nota**: Além dos “metadados”, na “edição em massa” é possível alterar as seguintes configurações de cada item:
    >
-   > **“Status”**: É possível alterar essa configuração para os valores: “Publicado”, “Privado”, “Rascunho” e “Lixo”;
+   > **“Status”**: É possível alterar essa configuração para os valores: “Publicado”, “Privado”, “Pendente”, “Rascunho” e “Lixo”;
+   >
+   > **“Autoria”**: É possível trocar o autor dos itens;
    >
    > **“Permitir comentários”**: É possível alterar essa configuração para os valores: “Aberto” e “Fechado”.
-
-### 
 
 -----
 
 ## Excluir Itens em Massa
 
-1. Selecione a “Coleção” que contém os “itens” que deseja excluir;
+1. Na seção “Coleções”, clique em “Lista de itens” no cartão da “coleção” que contém os “itens” que deseja excluir;
 
-   ![Acesse o painel de controle](\_assets\images\Selecao_Colecao.png)
+   ![Acesse o painel de controle](_assets/images/Selecao_Colecao.png)
 
 2. Clique na “caixa de seleção” (localizada à esquerda das miniaturas dos itens) de cada um que deseja excluir ou clique em “Selecionar todos os itens na página”;
 
-   ● Se desejar, também é possível selecionar todos os “itens da coleção”. Para isso, primeiro clique em “Selecionar todos os itens na página” e então clique em “Selecionar todos”.
+   ● Se desejar, também é possível selecionar todos os “itens da coleção”. Para isso, primeiro clique em “Selecionar todos os itens na página” e então clique em “Selecione todos N itens” (o número muda conforme a seleção). Essa opção só aparece quando há mais itens do que cabem na página.
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_Massa_Editar_Itens_selecao.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_Massa_Editar_Itens_selecao.png)
 
-3. À direita, clique em “Ações para seleção”;
+3. À direita, clique em “Ações para a seleção”;
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_Acoes_para_selecao.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_Acoes_para_selecao.png)
 
 4. Selecione “Enviar para lixeira” para excluir os “itens” selecionados;
 
-   ○ Uma janela de confirmação será exibida, clique em “Continuar” para confirmar a operação.
+   ○ Uma janela de confirmação será exibida, clique em “Confirmar” para confirmar a operação.
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_enviar_lixeira.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_enviar_lixeira.png)
+
+   ![Janela de confirmação do envio para a lixeira](_assets/images/Acoes_em_massa_enviar_lixeira_confirmacao.png)
 
 ### Excluir Permanentemente ou restaurar Itens em Massa da Lixeira
 
 1. Os arquivos enviados para a lixeira estão disponíveis na aba “Lixo” da “coleção”;
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_itens_no_lixo.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_itens_no_lixo.png)
 
 2. Clique na “caixa de seleção” (localizada à esquerda das miniaturas dos itens) de cada um que deseja deletar permanentemente ou clique em “Selecionar todos os itens na página”;
 
-   ○ Se desejar, também é possível selecionar todos os “itens” que estão na lixeira. Para isso, primeiro clique em “Selecionar todos os itens na página” e então clique em “Selecionar todos”.
+   ○ Se desejar, também é possível selecionar todos os “itens” que estão na lixeira. Para isso, primeiro clique em “Selecionar todos os itens na página” e então clique em “Selecione todos N itens” (o número muda conforme a seleção). Essa opção só aparece quando há mais itens do que cabem na página.
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_selecao_itens_lixeira.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_selecao_itens_lixeira.png)
 
-3. À direita, clique em “Ações para seleção”;
+3. À direita, clique em “Ações para a seleção”;
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_Lixeira_Acoes_para_selecao.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_Lixeira_Acoes_para_selecao.png)
 
   4. Clique em “Deletar permanentemente” para excluir os “itens” de forma irreversível;
 
      !>**Atenção**: Uma vez deletado permanentemente um “item”, não é possível o recuperar.
 
-     ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_Deletar_permanentemente.png)
+     ![Acesse o painel de controle](_assets/images/Acoes_em_massa_Deletar_permanentemente.png)
+
+     Uma janela de aviso pede a confirmação. Clique em “Confirmar” para deletar ou em “Cancelar” para desistir.
+
+     ![Janela de confirmação da exclusão permanente](_assets/images/Acoes_em_massa_Deletar_permanentemente_confirmacao.png)
 
   5. Ou clique em “Restaurar do Lixo”, para restaurar os “itens” selecionados para a coleção.
 
-     ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_Restaurar_do_Lixo.png)
+     ![Acesse o painel de controle](_assets/images/Acoes_em_massa_Restaurar_do_Lixo.png)
 
 -----
 
-## Editar Itens em Sequencia
+## Editar Itens em Sequência
 
-1. Selecione a “Coleção” que deseja para a edição dos “itens”;
+1. Na seção “Coleções”, clique em “Lista de itens” no cartão da “coleção” cujos “itens” deseja editar;
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_itens_no_lixo.png)
+   ![Acesse o painel de controle](_assets/images/Selecao_Colecao.png)
 
 2. Clique na “caixa de seleção” (localizada à esquerda das miniaturas dos “itens”) de cada um que deseja editar ou clique em “Selecionar todos os itens na página”;
 
-   ● Se desejar, também é possível selecionar todos os “itens da coleção”. Para isso, primeiro clique em “Selecionar todos os itens na página” e então clique em “Selecionar todos”.
+   ● Se desejar, também é possível selecionar todos os “itens da coleção”. Para isso, primeiro clique em “Selecionar todos os itens na página” e então clique em “Selecione todos N itens” (o número muda conforme a seleção). Essa opção só aparece quando há mais itens do que cabem na página.
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_selecao_itens.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_selecao_itens.png)
 
-3. À direita, clique em “Ações para seleção”;
+3. À direita, clique em “Ações para a seleção”;
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_Acoes_para_selecao.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_Acoes_para_selecao.png)
 
 4. Selecione “Editar itens selecionados em sequência”;
 
-   ![Acesse o painel de controle](\_assets\images\editaritensselecionadosemmassa.png)
+   ![Opção de editar os itens selecionados em sequência](_assets/images/Acoes_em_massa_editar_em_sequencia.png)
 
-5. Edite os campos desejados;
+5. Edite os campos desejados. As alterações são salvas automaticamente ao sair de cada campo;
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_editar_metadados.png)
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_editar_metadados.png)
 
   6. No “rodapé da página” é exibida uma barra de progresso com as informações:
 
@@ -220,21 +230,19 @@ A criação de “itens em massa” é diferente da “importação de itens” 
 
      ○ Última vez que as alterações realizadas foram salvas;
 
-     ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_barra_progresso.png)
+     ![Acesse o painel de controle](_assets/images/Acoes_em_massa_barra_progresso.png)
 
-7. Ao concluir as alterações no “item” exibido, selecione:
+7. Ao concluir as alterações no “item” exibido, clique em **“Próximo”** para passar ao item seguinte (a partir do segundo item, **“Anterior”** volta ao item anterior). Como as alterações já foram salvas, não há botão de atualizar;
 
-   ○ **“Atualizar”**: As alterações realizadas no “item” serão salvas e o próximo “item” é exibido para edição;
+   ○ Para deixar o “item” como rascunho, mude o campo **“Status”** para “Rascunho”. As outras opções são “Publicado”, “Privado” e “Pendente”.
 
-   ○ **“Salvar como rascunho”**: O “item” tem seu “status” alterado para rascunho.
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_concluir_alteracoes.png)
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_concluir_alteracoes.png)
+8. No último “item”, clique em “Concluir” para voltar à lista de itens.
 
-8. Quando chegar no último “item” clique em “Atualizar” e depois “Concluir”.
+   ![Acesse o painel de controle](_assets/images/Acoes_em_massa_atualizar_concluir.png)
 
-   ![Acesse o painel de controle](\_assets\images\Acoes_em_massa_atualizar_concluir.png)
-
-   > Nota: Por padrão, ao iniciar a edição em sequência, os “metadados do item” aparecem colapsados. Para expandir os “metadados” e visualizar os valores preenchidos de cada “item” existem dois caminhos: clicar em “Expandir todos” ou “clicar em um metadado por vez”.
+   > Nota: Por padrão, ao iniciar a edição em sequência, os “metadados do item” aparecem colapsados. Para expandir os “metadados” e visualizar os valores preenchidos de cada “item” existem dois caminhos: usar o link acima da lista de metadados, que expande ou recolhe todos, ou clicar em um metadado por vez.
 
 
 
