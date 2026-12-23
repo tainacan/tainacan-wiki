@@ -85,6 +85,10 @@ Se sua coleção é pequena e simples, então é bem capaz que há algum problem
 
 ---
 
+### O Tainacan é acessível e está traduzido para outros idiomas?
+
+Sim. Desde a versão 1.0, o painel vem recebendo melhorias de acessibilidade, como navegação pelo teclado, foco visível e compatibilidade com leitores de tela (versões 1.0.2, 1.0.3 e 1.1). A versão 1.0.3 melhorou o suporte a idiomas escritos da direita para a esquerda (RTL). O Tainacan está disponível em português, inglês e espanhol, entre outros, e a versão 1.1 trouxe a tradução oficial para o alemão. As traduções são feitas pela comunidade no [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/tainacan/ ':ignore').
+
 ## Instalação e Hospedagem
 
 ### Qual a diferença entre wp.com e wp.org?
