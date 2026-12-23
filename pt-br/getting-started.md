@@ -2,6 +2,8 @@
 
 Vamos entender o que é possível fazer com o Tainacan e como eu posso usá-lo para gerir meu repositório digital de maneira fácil e intuitiva.
 
+> Nota: As imagens desta página mostram a interface anterior à versão 1.0. O caminho continua o mesmo, mas a aparência do painel mudou.
+
 ## O que queremos?
 
 Consideremos que eu tenho uma coleção de fotos que eu desejo expor para o mundo. No meu site WordPress eu já tenho posts e páginas que criei para falar sobre ela, mas agora quero montar meu repositório e organizar ele de maneira sistematizada. Tudo começa com a criação da coleção.

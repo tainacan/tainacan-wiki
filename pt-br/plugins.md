@@ -8,6 +8,13 @@ O Tainacan é um _plugin_ para o _WordPress_, o que significa que ele incrementa
 - [Modos de Visualização Extra](/pt-br/plugin-extra-view-modes) - Adiciona vários modos de visualização alternativos para a lista de itens.
 - [WordPress 3DHOP](/pt-br/plugin-3d-hop) (Beta) - Adiciona suporte a documentos com modelos 3D utilizando o [3D HOP](http://3dhop.net/);
 
+### Plugins da comunidade
+
+Outros desenvolvedores também publicam plugins para o Tainacan. Eles não são mantidos pela equipe do Tainacan, então confira a compatibilidade antes de instalar. Alguns exemplos:
+
+- [Bauhaus File Cleanup for Tainacan](https://wordpress.org/plugins/bauhaus-file-cleanup-for-tainacan/ ':ignore') - Apaga do servidor os arquivos de um item quando ele é excluído permanentemente, evitando arquivos esquecidos;
+- [Bauhaus Accessibility](https://wordpress.org/plugins/bauhaus-accessibility/ ':ignore') - Adiciona ao site o tradutor de Libras VLibras e uma barra de acessibilidade. Não é exclusivo do Tainacan.
+
 ## Instalando os plugins
 
 Os plugins listados acima que não estão mais em fase beta já podem ser instalados diretamente pelo painel administrativo do _WordPress_. Basta pesquisar por "Tainacan" na página de plugins do painel administrativo do seu site. Já os que estão em beta previsam de ter sua instalação feita manualmente. Veja como a seguir
