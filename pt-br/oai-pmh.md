@@ -26,8 +26,18 @@ Cada pedido ao endpoint usa um verbo, passado no parâmetro `verb`:
 
 Exemplo: `https://seusite.org/wp-json/tainacan/v2/oai/?verb=Identify`
 
+> Nota: Não há opção para ligar ou desligar o OAI-PMH na Página de Configurações. A resposta de `?verb=Identify` mostra o e-mail do administrador do site (o definido nas configurações gerais do WordPress). Se esse endereço não deve ficar público, troque-o por um e-mail institucional antes de divulgar o endpoint.
+
 ## Formato dos metadados
 
 Os registros são entregues no formato `oai_dc` (Dublin Core simples), seguindo o **mapeamento para Dublin Core** configurado em cada coleção. Por isso, para que os metadados saiam corretamente, mapeie os metadados da coleção para o Dublin Core nas configurações dos [metadados](/pt-br/metadata.md).
 
 > Nota: Antes de informar o endereço a um agregador, abra `?verb=ListRecords&metadataPrefix=oai_dc` no navegador para conferir quais itens e metadados estão sendo expostos.
+
+## Importar de outro repositório
+
+O caminho inverso, trazer para o Tainacan os registros de outro repositório OAI-PMH, é feito pelo importador OAI-PMH, em Repositório → Importadores. Veja [Importador OAI-PMH](/pt-br/importers.md#importador-oai-pmh).
+
+![Importadores disponíveis, com o OAI-PMH marcado](_assets/images/oai-pmh-acesso-importador.png)
+
+![Tela do Importador OAI-PMH, com os campos Link do URL de origem, Coleção Destino e Registros a serem importados](_assets/images/oai-pmh-importador.png)

@@ -231,7 +231,7 @@ Nome,Assunto|taxonomy|multiple|required,Número de Registro|numeric|required|col
 
    c. **“Delimitador de texto”**: caractere que delimita todos os valores dentro de uma mesma célula;
 
-   d. **“Codificação do arquivo”**: parâmetro que determina a codificação dos valores de texto do arquivo (geralmente UTF-8, garanta que o arquivo “.csv” esteja codificado conforme as opções disponíveis no importador);
+   d. **“Codificação do arquivo”**: parâmetro que determina a codificação dos valores de texto do arquivo (o padrão é “Automático”; geralmente o arquivo está em UTF-8, garanta que o arquivo “.csv” esteja codificado conforme as opções disponíveis no importador);
 
    e. **“Valor vazio”**: expressão utilizada no arquivo “.csv” para representar “metadados” que serão limpos durante atualização de “itens” já existentes numa “coleção”. A expressão padrão é [empty value].
 
@@ -268,7 +268,7 @@ Nome,Assunto|taxonomy|multiple|required,Número de Registro|numeric|required|col
         allowfullscreen>
     </iframe>
 
-    ● Caso algum “metadado” ainda não exista na “coleção”, selecione “Criar metadado”.
+    ● Caso algum “metadado” ainda não exista na “coleção”, selecione “Criar metadado”, ou “Criar metadado de repositório” para que ele valha em todas as “coleções”.
 
      ○ Ou se você desejar criar todos de uma vez, clique em “Marcar todos os metadados para serem criados”.
 
@@ -288,7 +288,7 @@ Nome,Assunto|taxonomy|multiple|required,Número de Registro|numeric|required|col
 
     ![Acesse o painel de controle](_assets\images\Importador_CSV_Mapeamento_Executar_Importacao.png)
 
-14. Você será redirecionado para a tela de “Atividades do Repositório” onde poderá acompanhar o andamento do “processo de importação”. Esta tela exibe todos os processos de importação já realizados nesta instalação, do mais recente para o mais antigo. Quando o processo for concluído, serão exibidos o “arquivo de registro” e, em caso de erros, o “arquivo de registro de erros”;
+14. Você será redirecionado para a tela “Processos”, onde poderá acompanhar o andamento do “processo de importação”. Esta tela exibe todos os processos de importação já realizados nesta instalação, do mais recente para o mais antigo. Quando o processo for concluído, abra a linha do processo pela seta para ver o “arquivo de registro” e, em caso de erros, o “arquivo de registro de erros”;
 
     ![Acesse o painel de controle](_assets\images\Importador_CSV_Atividades_Processos.png)
 
@@ -380,7 +380,7 @@ Uma vez terminada a criação do seu arquivo “.csv” com os termos desejados,
 
    ![Acesse o painel de controle](_assets\images\Importador_Vocabulario_CSV_Executar.png)
 
-9. Você será redirecionado para a tela de “Atividades do Repositório”, onde poderá acompanhar o andamento do “processo de importação”. Esta tela exibe todos os “processos de importação” já realizados nesta instalação, do mais recente para o mais antigo. Quando o processo for concluído, serão exibidos o “arquivo de registro” e, em caso de erros, o “arquivo de registro de erros;
+9. Você será redirecionado para a tela “Processos”, onde poderá acompanhar o andamento do “processo de importação”. Esta tela exibe todos os “processos de importação” já realizados nesta instalação, do mais recente para o mais antigo. Quando o processo for concluído, abra a linha do processo pela seta para ver o “arquivo de registro” e, em caso de erros, o “arquivo de registro de erros”;
 
 10. Uma vez terminado com sucesso o “processo de importação do vocabulário”, vá para a seção de “Taxonomias” e revise se a “Taxonomia” e os “Termos” foram importados como o esperado.
 
@@ -389,7 +389,7 @@ Uma vez terminada a criação do seu arquivo “.csv” com os termos desejados,
 A partir da versão 1.5.2, o importador **OAI-PMH** deixou de ser experimental. Ele traz para uma _“coleção”_ do Tainacan os registros de outro repositório que ofereça o protocolo [OAI-PMH](/pt-br/oai-pmh.md), como DSpace, Omeka ou outra instalação do Tainacan. Cada registro vira um _“item”_ da _“coleção”_ escolhida.
 
 1. Em Repositório → Importadores, escolha **OAI-PMH** (“Importar itens de uma fonte de dados OAI-PMH”);
-2. Escolha a _“coleção”_ de destino, como no importador CSV, e informe o URL base do provedor de dados OAI-PMH, começando com `http://` ou `https://`;
+2. Escolha a _“coleção”_ de destino, como no importador CSV, e informe, no campo “Link do URL de origem”, o URL base do provedor de dados OAI-PMH, começando com `http://` ou `https://`;
 3. Em **“Registros a serem importados”**, escolha:
    - **“Um conjunto”**: importa só um conjunto (set). Preencha **“Definição do conjunto”** com o valor do argumento `set` de um endereço `ListRecords`, ou cole um endereço que contenha `set=`;
    - **“O repositório completo”**: importa todos os registros. Cada conjunto vira um termo de uma _“taxonomia”_ “Conjuntos OAI-PMH”, guardado num _“metadado”_ de valores múltiplos da _“coleção”_;
@@ -426,7 +426,7 @@ Ao contrário dos importadores de CSV, não estamos realmente “importando” d
 
    ![Acesse o painel de controle](_assets\images\Importador_Teste_Parametros.png)
 
-6. Se deseja importar imagens do LoremFlickr para os seus “itens”, é possível configurar dimensões específicas (“altura” x “largura”) ou deixar 0 para que elas sejam aleatórias. Você também pode definir um “termo” de busca para “filtrar” o conteúdo da imagem;
+6. Se deseja importar imagens para os seus “itens”, marque “Adicionar imagens randômicas do Flickr” (as imagens vêm do serviço LoremFlickr). Nesse caso, é possível configurar dimensões específicas (“altura” x “largura”) ou deixar 0 para que elas sejam aleatórias. Você também pode definir um “termo” de busca para “filtrar” o conteúdo da imagem;
 
    a. Embora diversas, as imagens fornecidas pelo LoremFlickr possuem tamanho bem reduzido. Isso significa que mesmo não passando parâmetros elas podem vir pequenas e se comportar de maneira inesperada em alguns “modos de visualização”, caso estes esperem recortes maiores que o mínimo criado pelo “importador”.
 

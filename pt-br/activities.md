@@ -4,7 +4,7 @@ Todas as ações realizadas no Tainacan são registradas e podem ser consultadas
 
 > Nota: A partir da versão 1.1, as “atividades” são exibidas como uma **linha do tempo**, agrupadas por dia, com ícones para cada tipo de ação, links diretos para o que foi alterado e uma janela “Ver alterações” mais clara. Veja também [Histórico de valores de um metadado](#histórico-de-valores-de-um-metadado) e [Migração dos registros antigos](#migração-dos-registros-antigos).
 
-Ao clicar em uma “atividade”, é exibida uma janela com:
+Ao clicar em “Ver alterações”, em uma “atividade”, é exibida uma janela com:
 
 ![Acesse o painel de controle](_assets\images\103.png)
 
@@ -20,7 +20,7 @@ Ao clicar em uma “atividade”, é exibida uma janela com:
 
 ​		○ À direita, o quadro reúne as informações depois da alteração. 
 
-​	e. Administradores podem reverter estas alterações clicando em
+​	e. O botão **“Fechar”**. Não é possível reverter a alteração por essa janela.
 
 ## Registro de atividades do Repositório
 
@@ -34,17 +34,17 @@ Reúne atividades como criação, edição e exclusão de “coleções”, “m
 
    ![Acesse o painel de controle](_assets\images\051.png)
 
-3. Clique em “Atividades do Repositório”;
+3. No menu lateral “Repositório”, clique em “Atividades”;
 
    ![Acesse o painel de controle](_assets\images\104.png)
 
 4. Nesta página você pode filtrar as “atividades” por:
 
-   a. **“Intervalo de datas”**;
+   a. **“Intervalo de Datas”**;
 
-   b. **“Por usuário”**;
+   b. **Usuário**, no campo “Pesquisar usuários para filtrar”;
 
-   c. **“Busca geral”**.
+   c. **Busca geral**, no campo “Digite e tecle Enter...”.
 
    ![Acesse o painel de controle](_assets\images\105.png)
 
@@ -62,7 +62,7 @@ Reúne “atividades” como criação, edição e exclusão de “itens”, con
 
    ![Acesse o painel de controle](_assets\images\051.png)
 
-3. Clique na “Coleção” que você deseja e depois em "Atividades";
+3. No cartão da “Coleção” que você deseja, clique em “Lista de itens” e depois, no menu lateral da coleção, em “Atividades”;
 
    ![Acesse o painel de controle](_assets\images\106.png)
 
@@ -70,11 +70,11 @@ Reúne “atividades” como criação, edição e exclusão de “itens”, con
 
    ![Acesse o painel de controle](_assets\images\107.png)
 
-   ​	a. **“Intervalo de datas”**;
+   ​	a. **“Intervalo de Datas”**;
 
-   ​	b. **“Por usuário”**;
+   ​	b. **Usuário**, no campo “Pesquisar usuários para filtrar”;
 
-   ​	c. **“Busca geral”**.
+   ​	c. **Busca geral**, no campo “Digite e tecle Enter...”.
 
 
 
@@ -90,11 +90,11 @@ Reúne “atividades” como criação, edição e exclusão de “valores no it
 
    ![Acesse o painel de controle](_assets\images\051.png)
 
-3. Clique na “Coleção” que você deseja e, depois, clique no “Item” onde você deseja checar as “atividades”;
+3. No cartão da “Coleção” que você deseja, clique em “Lista de itens” e, depois, abra o “Item” onde você deseja checar as “atividades”;
 
    ![Acesse o painel de controle](_assets\images\108.png)
 
-4. No “item”, clique na aba “Atividades”;
+4. No rodapé do “item”, clique em “Ver registro de atividades”;
 
    ![Acesse o painel de controle](_assets\images\109.png)
 
@@ -102,11 +102,11 @@ Reúne “atividades” como criação, edição e exclusão de “valores no it
 
    ![Acesse o painel de controle](_assets\images\110.png)
    
-   a. **“Intervalo de datas”**;
+   a. **“Intervalo de Datas”**;
    
-   b. **“Por usuário”**;
+   b. **Usuário**, no campo “Pesquisar usuários para filtrar”;
    
-   c. **“Busca geral”**.
+   c. **Busca geral**, no campo “Digite e tecle Enter...”.
 
 ## Histórico de valores de um metadado
 

@@ -18,7 +18,7 @@ Com o Tainacan é possível exportar suas coleções ou suas Taxonomias (Vocabul
 
    
 
-3. Clique em "Exportadores":
+3. No menu lateral “Repositório”, clique em "Exportadores":
 
    ![Selecione Exportador](\_assets\images\exportador_03.png)
 
@@ -46,13 +46,15 @@ Com o Tainacan é possível exportar suas coleções ou suas Taxonomias (Vocabul
 
    e. **“Mapeamento”**: o Tainacan permite que você mapeie seus “metadados” para o padrão “Dublin-Core”. Nesta opção você define se os “metadados” mapeados previamente devem vir com os marcadores do padrão;
 
-   f. **“Envie-me um e-mail quando concluído”**: Este processo pode levar algum tempo. Marque esta opção para receber um e-mail quando o processo estiver completo. Você também pode acompanhar o “status do processo” visitando “Atividades Página”.
+   f. **“Envie-me um e-mail quando concluído”**: Este processo pode levar algum tempo. Marque esta opção para receber um e-mail quando o processo estiver completo. Você também pode acompanhar o “status do processo” visitando a página “Processos”.
+
+   > Nota: a tela também tem a opção “Incluir nome da seção de metadados”, que acrescenta ao arquivo o nome da seção de cada “metadado”.
 
    
 
-6. Após realizar as configurações, clique em Executar. Você será redirecionado para a tela de **Atividades do Repositório** onde poderá acompanhar o andamento do *processo de importação*. Esta tela exibe todos os processos de importação já realizados nesta instalação, do mais recente para o mais antigo. Quando o processo for concluído, serão exibidos o **arquivo de registro** e, em caso de erros, o **arquivo de registro de erros**.
+6. Após realizar as configurações, clique em Executar. Você será redirecionado para a tela **Processos**, onde poderá acompanhar o andamento do *processo de importação*. Esta tela exibe todos os processos de importação já realizados nesta instalação, do mais recente para o mais antigo. Quando o processo for concluído, abra a linha do processo pela seta para ver o **arquivo de registro** e, em caso de erros, o **arquivo de registro de erros**.
 
-   ![Atividades do Repositório](\_assets\images\exportador_06.png)
+   ![Processos](\_assets\images\exportador_06.png)
 
    
 
@@ -74,7 +76,7 @@ Com o Tainacan é possível exportar suas coleções ou suas Taxonomias (Vocabul
 
    
 
-7. No final do processo, clique no link "Download" para baixar o arquivo:
+7. No final do processo, abra a linha do processo pela seta e clique no link "Download" para baixar o arquivo:
 
    ![Download](\_assets\images\exportador_07.png)
 
@@ -90,11 +92,11 @@ Com o Tainacan é possível exportar suas coleções ou suas Taxonomias (Vocabul
 
    ![Selecione Tainacan](\_assets\images\exportador_02.png)
 
-3. Clique em "Exportadores"; 
+3. No menu lateral “Repositório”, clique em "Exportadores"; 
 
    ![Selecione Exportador](\_assets\images\exportador_03.png)
 
-4. Escolha a opção "Vocabulary CSV";
+4. Escolha a opção "Vocabulário CSV";
 
    ![Selecione Exportador](\_assets\images\exportador_116.png)
 
@@ -106,9 +108,9 @@ Com o Tainacan é possível exportar suas coleções ou suas Taxonomias (Vocabul
 
    b. **“Taxonomia de origem”**: a “Taxonomia” que você deseja exportar;
 
-   c. **“Envie-me um e-mail quando concluído”**: Este processo pode levar algum tempo. Marque esta opção para receber um e-mail quando o “processo” estiver completo. Você também pode acompanhar o “status do processo” visitando as “Atividades do Repositório”.
+   c. **“Envie-me um e-mail quando concluído”**: Este processo pode levar algum tempo. Marque esta opção para receber um e-mail quando o “processo” estiver completo. Você também pode acompanhar o “status do processo” visitando a página “Processos”.
 
-6. Após realizar a configuração dos parâmetros, clique em "Executar". Você será redirecionado para a tela de “Atividades do Repositório” onde poderá acompanhar o andamento do “processo de importação”. Esta tela exibe todos os “processos de importação” já realizados nesta instalação, do mais recente para o mais antigo. Quando o “processo” for concluído, serão exibidos o “arquivo de registro” e, em caso de erros, o “arquivo de registro de erros”;
+6. Após realizar a configuração dos parâmetros, clique em "Executar". Você será redirecionado para a tela “Processos”, onde poderá acompanhar o andamento do “processo de importação”. Esta tela exibe todos os “processos de importação” já realizados nesta instalação, do mais recente para o mais antigo. Quando o “processo” for concluído, abra a linha do processo pela seta para ver o “arquivo de registro” e, em caso de erros, o “arquivo de registro de erros”;
 
    ![Selecione Exportador](\_assets\images\exportador_118.png)
 
@@ -126,7 +128,7 @@ Com o Tainacan é possível exportar suas coleções ou suas Taxonomias (Vocabul
 
    g. **“Download”**: quando o processo chega ao fim, o sistema disponibiliza o arquivo em “csv” para download, bastando clicar no link.
 
-7. No final do processo, clique no link "Download" para baixar o arquivo.
+7. No final do processo, abra a linha do processo pela seta e clique no link "Download" para baixar o arquivo.
 
    ![Selecione Exportador](\_assets\images\exportador_119.png)
 

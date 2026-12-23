@@ -8,21 +8,32 @@ Para abrir o painel, acesse o painel de controle do WordPress e clique em “Tai
 
 A tela inicial do Tainacan (o link “Início” do menu, também chamada de painel ou Dashboard) é formada por **cartões**:
 
-- Um cartão do **repositório**, com atalhos para as áreas gerais;
-- Um cartão para **cada coleção**, com atalhos para os itens, metadados, filtros e configurações dela;
+- Um cartão **Repositório**, com atalhos para “Taxonomias”, “Metadados”, “Filtros” e “Importadores”. As demais áreas do repositório, como “Atividades” e “Exportadores”, ficam no menu lateral;
+- Um cartão **Coleções**, com atalhos para “Lista de coleções”, “Lista de itens”, “Nova coleção” e “Lista dos meus itens”;
+- Um cartão para **cada coleção**, com atalhos para a lista de itens, os metadados e as configurações dela, e um link para a página pública;
 - Um cartão com **conteúdos de apoio**, com links para esta Wiki e para o fórum da comunidade;
 - Um cartão com as **notícias de lançamento** do Tainacan.
 
+![Tela inicial do Tainacan, com os cartões Repositório, Coleções, Conteúdo de ajuda e tutoriais, Novidades e eventos e o cartão de uma coleção](_assets/images/painel-inicio.png)
+
 Os cartões podem ser recolhidos e reordenados, e a arrumação fica salva para cada usuário. Para esconder um cartão, use as “Opções de tela”, no canto superior direito, e desmarque o cartão. Desenvolvedores podem acrescentar cartões próprios.
+
+![Opções de tela abertas na tela inicial, com a escolha dos cartões e a integração com o painel do WordPress](_assets/images/painel-opcoes-de-tela.png)
 
 ## Menu lateral
 
 Todo o Tainacan é acessado por um menu lateral único, organizado em seções:
 
 - **Início**: a tela inicial, descrita acima;
-- **Coleções**: “Lista de coleções”, “Todos os itens” e **“Meus itens”**. Quando uma coleção é aberta, o menu passa a mostrar os links dessa coleção (itens, metadados, filtros, atividades, relatórios e configurações);
-- **Repositório**: “Metadados”, “Filtros”, “Taxonomias”, “Atividades”, **“[Processos](/pt-br/activities.md#processos-em-segundo-plano)”** (importações, exportações e outras tarefas em segundo plano), “[Relatórios](/pt-br/reports.md)”, “Importadores” e “Exportadores”;
+- **Repositório**: “Metadados”, “Filtros”, “Taxonomias”, “Atividades”, **“[Processos](/pt-br/activities.md#processos-em-segundo-plano)”** (importações, exportações e outras tarefas em segundo plano), “Permissões”, “[Relatórios](/pt-br/reports.md)”, “Importadores” e “Exportadores”;
+- **Coleções**: “Lista de coleções”, “Todos os itens” e **“Meus itens”**. Quando uma coleção é aberta, o menu passa a mostrar os links dessa coleção (itens, meus itens, configurações, metadados, filtros, atividades, permissões, exportadores e relatórios);
 - **Outros**: “[Configurações](/pt-br/settings-page.md)”, “Funções de usuário” (onde também fica a [Aparência do Admin](/pt-br/admin-appearance.md) de cada função), “Diagnóstico do Sistema” e “Ferramentas de manutenção”.
+
+![Menu lateral do Tainacan, com a seção Repositório aberta](_assets/images/painel-menu-lateral.png)
+
+A tela “Processos” lista as importações, exportações e outras tarefas em segundo plano:
+
+![Tela Processos, com processos de importação e exportação concluídos](_assets/images/painel-processos.png)
 
 O menu pode ser recolhido; nesse caso, os submenus abrem como painéis flutuantes ao clicar. No modo de tela cheia, o menu mostra também um link de volta para o painel do WordPress e um link para o site público.
 
