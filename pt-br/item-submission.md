@@ -32,6 +32,8 @@ Se estiver no seu interesse abrir sua “coleção” para usuários anônimos, 
 
 **“Status padrão”**: Todo “item” criado pelo formulário, terá um “status padrão”. Para garantir que os “itens” possam ser validados antes de irem parar na coleção pública, recomenda-se manter o seu status como “Privado” ou “Rascunho”. A principal diferença é que “itens rascunho” não precisam ter sido completados, portanto nem toda validação de “metadados obrigatórios”, por exemplo, foi feita. “Itens privados” só serão vistos por usuários logados e com permissão para tal, possivelmente revisores do seu fluxo de aprovação de “itens”.
 
+> Nota: Se a “coleção” estiver configurada para “Exigir documento” (a partir da versão 1.5), o formulário de submissão também só aceita o envio com um documento preenchido. Consulte Coleções para saber mais.
+
 **“Usar a verificação reCAPTCHA no formulário de submissão”**: Por fim, como em qualquer formulário na Web, é importante proteger seu site contra ataques de usuários mal intencionados. Detalhamos melhor a funcionalidade da opção “Usar a verificação reCAPTCHA no formulário de submissão” em uma sessão separada.
 
 ## Criando o Bloco de Submissão de Itens
@@ -111,6 +113,8 @@ Como é possível notar na prévia do bloco, o _“formulário de submissão de 
 2. A “Miniatura”, que representará o “item” nas listagens e que por padrão é gerada automaticamente a partir do “Documento”, mas pode ser submetida pelo usuário;
 3. A “lista de Anexos”, que pode ser de um ou mais arquivos relacionados de alguma maneira ao “item”;
 4. A “lista de Metadados”, que constitui as informações gerais do “item” e dá cara aos dados exigidos pelo formulário.
+
+> Nota: A partir da versão 0.20, se a “coleção” tiver [seções de metadados](/pt-br/metadata-sections.md), o bloco tem a opção “Mostrar as seções de metadados como passos no formulário”, que exibe cada seção como uma etapa, como nos formulários de várias páginas. Cada etapa termina com um botão de avançar, e o botão de enviar aparece só na última.
 
 Estes rótulos podem fazer sentido na interface administrativa do Tainacan mas, talvez você prefira usar termos que comuniquem melhor com o seu público. Por exemplo, talvez “Informações” seja mais claro que “Metadados” e “Arquivos extras” seja melhor que “Anexos”. Por isto, nesta sessão você pode alterar estes rótulos. Você também pode optar por deixá-los em branco, o que ocultará estas separações entres as sessões, dando uma noção de unidade aos campos do formulário.
 

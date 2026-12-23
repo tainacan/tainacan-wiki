@@ -69,6 +69,10 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
        allowfullscreen>
    </iframe>
 
+   > Nota: Se a “coleção” estiver configurada para exigir documento (a partir da versão 1.5), o “item” pode ser salvo como “rascunho” sem documento, mas só pode ser publicado com um arquivo, texto ou URL de fato preenchido. Escolher apenas o tipo de documento não basta. Consulte Coleções para saber mais.
+
+   > Nota: A partir da versão 1.5.2, também é possível arrastar um arquivo do computador e soltá-lo sobre a área do documento, vazia ou já preenchida. Enquanto o arquivo está sobre a área, aparece o aviso “Solte o arquivo aqui para defini-lo como documento do item.”, e uma barra mostra o andamento do envio. Se o “item” já tiver documento, o Tainacan pergunta antes de substituí-lo, e o arquivo anterior continua nos anexos. Se você soltar vários arquivos, só o primeiro vira documento. Esse recurso só aparece quando o tipo de documento “Arquivo” está habilitado na “coleção”.
+
 6. Defina uma miniatura para o “item”
 
    > Nota: Documentos principais nos formatos “PDF”, “imagens”, “vídeos”, “URL”, geram sua própria miniatura automaticamente.
@@ -81,11 +85,21 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
 7. Determine o status do item:
 
-   ● **“Público”**: O “item” poderá ser visualizado por todos;
+   > Nota: A partir da versão 0.21.12, o seletor de status fica no canto superior direito do formulário, acima do documento, e explica brevemente o que significa cada status. Em um “item” novo, o seletor mostra “Rascunho automático” e fica bloqueado: o status é escolhido na janela “Tudo pronto para criar este item?”, que abre ao clicar em “Criar item” (veja o passo 10). Depois de criado, o status pode ser trocado nesse seletor.
+
+   ● **“Publicado”**: O “item” poderá ser visualizado por todos;
 
    > ○ Nota: O controle de visibilidade do “item” para o público externo é definido pelo “status da coleção”. 
 
-   ● **“Privado”:** O “item” fica visível apenas para editores da coleção. Consulte Permissões de Usuários para saber mais.
+   ● **“Privado”:** O “item” fica visível apenas para quem o criou e para quem tem permissão de ver itens privados de outras pessoas. Consulte Permissões de Usuários para saber mais;
+
+   ● **“Pendente”**: O “item” ainda não é publicado, nem de forma privada, e não tem endereço (URL) próprio. Serve para indicar que o “item” está pronto para ser revisado e publicado por alguém com permissão para isso. Disponível a partir da versão 0.21.14.
+
+   > Nota: Ao contrário do “rascunho”, um “item” pendente só pode ser salvo com todos os metadados obrigatórios preenchidos.
+
+   > Nota: Usuários que podem editar itens, mas não podem publicá-los, conseguem salvar seus próprios “itens” como “rascunho” ou “pendente”. Para publicar, é preciso a permissão “Publicar itens”. Para editar ou excluir “itens” privados, há as permissões próprias “Editar itens privados” e “Excluir itens privados”, separadas da permissão de editar itens de outras pessoas. Consulte Permissões de Usuários para saber mais.
+
+   > Nota: Na lista de “itens” da “coleção”, os “itens” pendentes aparecem na aba “Pendente”.
 
    ![Acesse o painel de controle](\_assets\images\Criar_Itens_Status_item.png)
 
@@ -96,6 +110,8 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
    b. Os comentários podem ser gerenciados na seção de comentários do “painel do WordPress”. Saiba mais na documentação do WordPress;
 
    ![Acesse o painel de controle](\_assets\images\Criar_Itens_Permitir_Comentarios.png)
+
+   > Nota: A partir da versão 0.21.12, o formulário pode exibir a seção “Data da publicação” (o rótulo pode ser alterado nas configurações da coleção), com o autor do “item”, o slug (a parte da URL que identifica o “item”), o status e a opção de comentários. Essa seção só aparece se o administrador da “coleção” ativar ao menos uma das opções “Permitir mudar o slug do item”, “Permitir mudar o autor do item” ou “Permitir habilitar comentários nos itens”, em “Opções do formulário de edição de item”, nas configurações da “coleção”. Ao trocar o autor, um aviso é exibido e a mudança só vale depois de confirmada. Atenção: o autor original pode perder a permissão de editar o “item”.
 
 9. Preencha os campos disponíveis na seção de metadados:
 
@@ -114,11 +130,11 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
 10. Para concluir a “criação do item”, escolha entre as opções abaixo:
 
-    ● **“Publicar”**: O “item” será publicado na “coleção”;
-
-    ● **“Salvar como rascunho”**: O “item” adicionado ficará disponível apenas na seção “Rascunho” da “coleção”;
+    ● **“Criar item”**: Abre a janela “Tudo pronto para criar este item?”, onde você escolhe o status (“Publicado”, “Privado”, “Pendente” ou “Rascunho”) e confirma em “Criar item”. Lembre-se de que a visibilidade do “item” também é restringida pelo status da “coleção”;
 
     ● **“Descartar”**: A criação do “item” é interrompida, e os campos preenchidos não serão salvos.
+
+    > Nota: Até a versão 0.21.11, o rodapé tinha as opções “Publicar” e “Salvar como rascunho”, que aparecem na imagem abaixo. A partir da versão 0.21.12, o status é escolhido na janela de confirmação e, depois, no seletor do topo do formulário (veja o passo 7).
 
     ![Acesse o painel de controle](\_assets\images\Criar_Itens_Descastar_Rascunho_Salvar.png)
 
@@ -148,13 +164,13 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    ![Acesse o painel de controle](\_assets\images\Editar_Itens_Selecionar_Lapis.png)
 
-5. Para concluir a edição do "item", escolha entre as opções abaixo:
+5. Para concluir a edição do "item", escolha entre as opções do rodapé:
 
-   ● **“Atualizar”**: As alterações no “item” serão salvas;
+   ● **“Concluir”**: As alterações no “item” são salvas e o formulário é fechado;
 
-   ● **“Enviar para a lixeira”**: O “item” será enviado para a lixeira;
+   ● **“Enviar para lixeira”**: O “item” será enviado para a lixeira.
 
-   ● **“Voltar para rascunho”**: O “item” será transformado em “Rascunho”.
+   > Nota: Para mudar o status do “item” (por exemplo, voltar para “Rascunho”), use o seletor de status no canto superior direito do formulário. Até a versão 0.21.11, o rodapé tinha as opções “Atualizar”, “Enviar para a lixeira” e “Voltar para rascunho”, que aparecem na imagem abaixo.
 
    ![Acesse o painel de controle](\_assets\images\Editar_itens_lixeira_rascunho_atualizar.png)
 
