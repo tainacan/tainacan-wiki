@@ -21,9 +21,9 @@ Os plugins listados acima que não estão mais em fase beta já podem ser instal
 
 ### Instalando um plugin pelo Painel
 
-Uma maneira visual de instalar os plugins que foram baixados é ir ao painel administrativo do _WordPress_, acessar a sessão de Plugins e clicar em "Adicionar novo". Isto te levará para a lista de plugins e no topo você verá o botão "Enviar plugin" onde você poderá selecionar seu arquivo `.zip`.
+Uma maneira visual de instalar os plugins que foram baixados é ir ao painel administrativo do _WordPress_, acessar a sessão de Plugins e clicar em "Adicionar plugin". Isto te levará para a tela "Instalar plugins" e no topo você verá o botão "Enviar plugin" onde você poderá selecionar seu arquivo `.zip`.
 
-![Instalando um plugin pelo painel do WordPress](../_assets/images/plugins_1.png)
+![Instalando um plugin pelo painel do WordPress](_assets/images/plugins_1.png)
 
 ### Instaling um plugin via WP-CLI
 
