@@ -33,6 +33,34 @@ Para usar algum dos blocos, basta editar um post ou uma página e procurar na li
 - [Carrossel de Itens](/pt-br/blocks-items#carrossel-de-itens);
 - [Carrossel de Coleções](/pt-br/blocks-collections#carrossel-de-coleções);
 - [Carrossel de Termos](/pt-br/blocks-terms#carrossel-de-termos);
+- Blocos de Metadados e Seções do Item (a partir da versão 0.19.2), descritos abaixo;
+- Lista de Itens Relacionados do Tainacan (a partir da versão 1.0), descrito abaixo;
+- Variações do bloco Loop de consulta (a partir da versão 0.20), descritas abaixo.
+
+### Blocos de Metadados e Seções do Item
+
+A partir da versão 0.19.2, um conjunto de seis blocos permite exibir os metadados de um item em qualquer post ou página, com a mesma organização em [seções](/pt-br/metadata-sections.md) do painel. O bloco principal é o de **Seções de metadados**, que traz a lista de seções do item; dentro dele ficam os blocos de cada seção (com título, descrição e lista de metadados) e de cada metadado. Os blocos principais têm a opção de **sincronizar dinamicamente com o Tainacan**, para que a exibição acompanhe as mudanças de ordem dos metadados feitas no painel.
+
+### Lista de Itens Relacionados do Tainacan
+
+A partir da versão 1.0, este bloco mostra os itens que apontam para o item atual por meio de um [metadado de Relacionamento](/pt-br/metadata.md#relacionamento), ou seja, o caminho inverso do relacionamento. Os itens podem ser exibidos em carrossel, em grade ou em galeria com zoom. Como é um bloco, funciona em qualquer página e também em temas de blocos. A partir da versão 1.4, é possível limitar, na barra lateral do bloco, de quais coleções vêm os itens relacionados.
+
+### Variações do bloco Loop de consulta
+
+A partir da versão 0.20, o bloco nativo do WordPress **Loop de consulta** (Query Loop) ganhou variações prontas para listar Coleções e Itens do Tainacan (e, depois, Taxonomias), com o visual do tema ativo. Elas aparecem na lista de blocos do editor.
+
+## Desativar blocos e variações
+
+A partir da versão 1.1, a [Página de Configurações](/pt-br/settings-page.md) tem uma seção para os blocos do Tainacan. Na opção “Blocos Tainacan ativados” é possível desativar os blocos e as variações do Loop de consulta que não são usados, o que deixa o editor mais leve e a lista de blocos mais simples.
+
+## Opções adicionadas aos blocos de listas
+
+- **Mais metadados e modos de visualização** (a partir da versão 0.21.5): o bloco de lista de itens pode usar os modos de visualização do Tainacan (tabela, fichas, lista, mapa) como layout, exibindo os metadados marcados para aparecer na listagem;
+- **Cores de botões e links** (a partir da versão 1.1): na aba de estilos, a seção de cores define fundo e texto de botões e links, como as setas dos carrosséis;
+- **Mostrar imagem** (a partir da versão 1.2): a opção passou a valer também nos modos cartões, tabela e lista;
+- **“Ordem aleatória”** (a partir da versão 1.5): os blocos de lista dinâmica de itens e de carrossel de itens podem exibir os itens em ordem aleatória.
+
+> Nota: O bloco antigo “Lista de Itens do Tainacan”, desatualizado desde a versão 0.18, foi removido na versão 1.1. Use o bloco “Lista de Itens da Coleção”.
 
 ## Alguns conceitos importantes
 
