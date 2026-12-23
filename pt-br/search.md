@@ -10,10 +10,18 @@ As listas de itens do Tainacan, tanto no painel administrativo quanto nas págin
 
 Digite um termo no campo de busca e pressione Enter. Por padrão, o Tainacan procura o termo no título, na descrição e em todos os metadados textuais dos itens. Esse comportamento pode ser ajustado na [Página de Configurações](/pt-br/settings-page.md), na seção “Busca e desempenho”, e é explicado em detalhes em [Mecanismo de Busca](/pt-br/search-engine.md).
 
+![Campo de busca da lista de itens, com o termo “gato” digitado](_assets/images/busca-campo-de-busca.png)
+
 ### Frase inteira ou cada palavra
 
 - A partir da versão 0.19.2, a busca textual procura a **frase inteira** digitada. Ao buscar `casa de farinha`, por exemplo, só aparecem itens com essa sequência exata de palavras.
 - A partir da versão 1.3, a opção **“Pesquisar cada palavra separadamente por padrão”**, em Configurações → Busca e desempenho, faz a busca considerar cada palavra separadamente: aparecem os itens que tenham qualquer uma delas. Mesmo com essa opção ativa, colocar o termo entre aspas (`"casa de farinha"`) busca a frase exata.
+
+### Pesquise enquanto você digita
+
+Com a opção **“Pesquise enquanto você digita”** ativa em Configurações → Busca e desempenho, os resultados são atualizados enquanto o termo é digitado, sem precisar pressionar Enter. Termos com menos de dois caracteres só são buscados com Enter. A opção vem desligada.
+
+![Lista de itens já filtrada enquanto o termo é digitado](_assets/images/busca-pesquise-enquanto-digita.png)
 
 ### Ordenação por relevância
 
@@ -37,8 +45,12 @@ A busca avançada permite combinar critérios sobre metadados específicos, como
 
 1. Na lista de itens, clique em “Busca avançada”, ao lado do campo de busca;
 2. Escolha um metadado, um operador de comparação e o valor buscado;
-3. Para incluir mais critérios, adicione novas linhas;
-4. Clique em “Buscar” (ou “Aplicar”) para ver os resultados. Os critérios aplicados aparecem como etiquetas acima da lista e podem ser removidos um a um.
+3. Para incluir mais critérios, clique em “Adicionar outro critério de busca”;
+
+![Busca avançada aberta, com o critério Câmera, Contém, Canon](_assets/images/busca-avancada.png)
+4. Clique em “Aplicar” para ver os resultados. Os critérios continuam visíveis no painel da busca avançada, onde podem ser alterados ou removidos. No painel administrativo, “Fechar busca” desfaz a busca avançada.
+
+![Resultado da busca avançada, com o critério no painel acima da lista](_assets/images/busca-avancada-resultado.png)
 
 ### Operadores “Possui valor” e “Não possui valor”
 

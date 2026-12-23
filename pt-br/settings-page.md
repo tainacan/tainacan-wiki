@@ -2,11 +2,11 @@
 
 A Página de Configurações do Plugin foi introduzida na versão `1.0.0` para oferecer aos usuários configurações poderosas sobre o comportamento padrão do plugin. Se você é um Administrador ou tem a permissão `manage_options`, pode acessá-la através do "Admin Tainacan" -> "Outros" -> "Configurações". Algumas dessas opções já estavam disponíveis anteriormente via constantes PHP que tinham que ser definidas em arquivos do servidor como o `wp-config.php`. Neste documento cobriremos cada uma das opções disponíveis por seção.
 
-![Captura de tela da página de configurações do plugin](./../_assets/images/settings-page-1.png ':class=alignwide')
+![Captura de tela da página de configurações do plugin](_assets/images/settings-page-1.png ':class=alignwide')
 
 Estas são opções que afetam todo o plugin e todos os usuários. Você também pode estar procurando por [configurações de aparência do administrador por função do usuário](pt-br/admin-appearance.md), [configurações no nível da coleção](pt-br/collections.md) ou até mesmo [configurações específicas do tema](pt-br/theme.md) que seu tema pode oferecer.
 
-## 1. Busca e Performance
+## 1. Busca e desempenho
 
 Esta seção contém opções que podem impactar o tempo de resposta e performance do seu servidor. Algumas opções podem ser desabilitadas pelas configurações do seu servidor, então use com cuidado.
 
@@ -43,7 +43,7 @@ Esta seção contém opções que podem impactar o tempo de resposta e performan
 **Impedir pré-carregamento de vídeos** (a partir da versão 1.4)
 - **Descrição**: Impede que os vídeos das páginas de itens comecem a ser baixados antes de o visitante clicar para assistir, economizando banda do servidor.
 
-**Valores dinâmicos dos filtros**
+**Valores de filtros dinâmicos**
 - **Descrição**: Sempre que um filtro é aplicado na busca facetada, você notará que outros filtros são recarregados e suas facetas (opções) são reduzidas. Este comportamento ajuda a refinar a busca mas pode desacelerar os resultados. Desabilite para manter todas as opções de filtro disponíveis, mesmo que selecioná-las possa resultar em buscas vazias.
 - **Padrão**: Habilitado
 - **Impacto**: Se desabilitado, isso pode aumentar significativamente a velocidade dos resultados de busca
@@ -55,13 +55,13 @@ Esta seção contém opções que podem impactar o tempo de resposta e performan
 - **Impacto**: Se desabilitado, isso pode aumentar a velocidade dos resultados de busca, pois as contagens de facetas são pesadas para processar
 - **Nota**: Esta configuração pode ser sobrescrita pela constante `TAINACAN_FACETS_DISABLE_COUNT_ITEMS`
 
-## 2. Modelos Padrão do Tema
+## 2. Modelos de página padrão do tema
 
 Esta seção contém opções relacionadas à [compatibilidade com temas](pt-br/theme.md). Se seu tema não implementa suas próprias versões dos [modelos do Tainacan](pt-br/tainacan-pages.md), você pode habilitar algumas opções que sobrescreverão os modelos padrão do WordPress. Tenha em mente que o plugin não sabe nada sobre as classes, tamanhos de container e estética do seu tema, então ele faz um esforço para ser genérico enquanto ainda oferece as funcionalidades esperadas nessas páginas. Personalizações extras podem exigir pelo menos algum conhecimento de CSS.
 
 ### Configurações Disponíveis:
 
-**Página de item**
+**Página do Item**
 - **Descrição**: Substitui o modelo tipo post do WordPress com informações básicas do item
 - **Padrão**: Habilitado
 - **Funcionalidades**: Insere informações básicas do item incluindo o documento do item dentro da galeria de mídia, metadados personalizados e anexos
@@ -121,10 +121,10 @@ Esta seção contém opções que serão usadas como padrão para listas de iten
 
 **Ordem**
 - **Descrição**: Direção de ordenação padrão para itens
-- **Padrão**: Decrescente
+- **Padrão**: Descendente
 - **Opções**:
-  - Crescente
-  - Decrescente
+  - Ascendente
+  - Descendente
 
 ## Outras seções adicionadas depois da versão 1.0
 
