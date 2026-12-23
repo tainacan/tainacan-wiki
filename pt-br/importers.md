@@ -306,11 +306,11 @@ O formato de arquivo para a “importação de vocabulários” é o “.csv - c
 
 Para cada “termo” você pode informar o nome do termo e sua definição, por exemplo:
 
+```
 Termo 1,Definição do termo 1
-
 Termo 2,Definição do termo 2
-
 Termo 3,Definição do termo 3
+```
 
 Também é possível informar a hierarquia. Para isso, deixe as células à esquerda vazias, indicando o nível de hierarquia entre estes “termos”.
 
@@ -329,20 +329,16 @@ A planilha deve ficar parecida com este exemplo:
 Essa mesma planilha, quando salva no formato “.csv”, deve se parecer com este exemplo:
 
 ```
-Term 1,Definition of term 1,,
-
-Term 2,Definition of term 2,,
-
-,1st Child of term 2,Definition of this term,
-
-,2nd Child of term 2,Definition of this term,
-
-,,Gran child,Definition of grand child
-
-Term 3,Definition of term 3,,
-
-Term 4,Definition of term 4,,
+Termo 1,Definição do Termo 1,,
+Termo 2,Definição do Termo 2,,
+,1 Filho do Termo 2,Definição desse termo,
+,2 Filho do Termo 2,Definição desse termo,
+,,1 Neto do Filho 2,Definição do 1 Neto do Filho 2
+Termo 3,Definição do Termo 3,,
+Termo 4,Definição do Termo 4,,
 ```
+
+> [!WARNING] Não deixe linhas em branco no arquivo. Uma linha vazia é lida como erro de formatação (“incorrect formatted csv”) e interrompe a importação.
 
 ### Enviar o CSV para o Tainacan
 
