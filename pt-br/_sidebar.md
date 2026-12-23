@@ -4,6 +4,7 @@
   - [Perguntas Frequentes](pt-br/faq.md 'Perguntas Frequentes sobre o Tainacan - Tainacan Wiki')
   - [Conceitos Gerais](pt-br/general-concepts.md ' Conceitos Gerais sobre o Tainacan - Tainacan Wiki')
   - [Primeiros Passos](pt-br/getting-started.md 'Primeiros Passos com o Tainacan - Tainacan Wiki')
+  - [Conhecendo o Painel](pt-br/admin-panel.md 'Conheça o painel administrativo do Tainacan - Tainacan Wiki')
 - Instalação e configuração
   - [**Instalando o Tainacan**](pt-br/instalacao.md 'Instalando o Tainacan - Tainacan Wiki')
   - [Instalando em uma máquina Windows local](pt-br/xampp.md 'Instalando o plugin em uma máquina Windows local (sem servidor) - Tainacan Wiki')
@@ -28,6 +29,7 @@
   - [Configurações](pt-br/settings-page.md 'Uma visão detalhada da Página de Configurações do Plugin. - Tainacan Wiki')
   - [Permissões e Usuários](pt-br/users-roles.md 'Gerenciando Permissões e Funções de Usuários no Tainacan - Tainacan Wiki')
   - [Inserir e editar arquivos](pt-br/inserir-e-editar-arquivos.md 'Inserção e edição de arquivos - Tainacan Wiki')
+  - [Interoperabilidade (OAI-PMH)](pt-br/oai-pmh.md 'Coleta de metadados pelo protocolo OAI-PMH - Tainacan Wiki')
 - Páginas, Temas e Blocos
   - [Páginas do Tainacan](pt-br/tainacan-pages.md 'As Páginas geradas pelo plugin Tainacan - Tainacan Wiki')
   - [Temas Compatíveis](pt-br/theme.md 'Os temas que oferecem suporte ao Tainacan')
