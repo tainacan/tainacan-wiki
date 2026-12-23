@@ -18,7 +18,7 @@ Na página de configuração de toda “Coleção”, há um campo que permite h
 
    ![Acesse o painel de controle](_assets\images\120.png)
 
-2. No canto inferior direito, habilite a função "Permitir a submissão de item";
+2. Na seção “Opções de submissão de itens”, habilite a função "Permitir a submissão de item";
 
    ![Acesse o painel de controle](_assets\images\121.png)
 
@@ -30,7 +30,7 @@ Na página de configuração de toda “Coleção”, há um campo que permite h
 
 Se estiver no seu interesse abrir sua “coleção” para usuários anônimos, é importante entender que os “itens” não terão registro de “quem” os criou. No sistema administrativo, o campo “Criado por” conterá apenas a informação “anônimo”. Pode ser útil, neste caso, criar um “Metadado” que identifique o **autor da submissão**, como por exemplo, um “metadado tipo Texto” chamado “Nome do usuário”, marcado como obrigatório.
 
-**“Status padrão”**: Todo “item” criado pelo formulário, terá um “status padrão”. Para garantir que os “itens” possam ser validados antes de irem parar na coleção pública, recomenda-se manter o seu status como “Privado” ou “Rascunho”. A principal diferença é que “itens rascunho” não precisam ter sido completados, portanto nem toda validação de “metadados obrigatórios”, por exemplo, foi feita. “Itens privados” só serão vistos por usuários logados e com permissão para tal, possivelmente revisores do seu fluxo de aprovação de “itens”.
+**“Status padrão”**: Todo “item” criado pelo formulário, terá um “status padrão”. Para garantir que os “itens” possam ser validados antes de irem parar na coleção pública, recomenda-se não escolher “Publicado”. As opções são “Publicado”, “Privado”, “Pendente” (aguardando revisão antes de publicar) e “Rascunho”. A principal diferença é que “itens rascunho” não precisam ter sido completados, portanto nem toda validação de “metadados obrigatórios”, por exemplo, foi feita. “Itens privados” só serão vistos por usuários logados e com permissão para tal, possivelmente revisores do seu fluxo de aprovação de “itens”.
 
 > Nota: Se a “coleção” estiver configurada para “Exigir documento” (a partir da versão 1.5), o formulário de submissão também só aceita o envio com um documento preenchido. Consulte Coleções para saber mais.
 
@@ -97,7 +97,7 @@ Clique no “_bloco de submissão do item”_ e depois na _“engrenagem”_ que
 
 ![Acesse o painel de controle](_assets\images\128.png)
 
-Por padrão, esta informação aparece como na imagem abaixo:
+Depois do envio, a mensagem aparece como na imagem abaixo. Se você não preencher estes campos, o bloco usa um texto padrão, que pode aparecer em inglês:
 
 ![Acesse o painel de controle](\_assets\images\form_submission.png)
 
@@ -160,7 +160,7 @@ Este painel agrupa todas as funcionalidades de “esconder/mostrar” os demais 
 
 ### Cores e Tamanho
 
-Por fim, é possível alterar um pouco da aparência do formulário. Embora a estética dos componentes pode variar de acordo com o “tema” usado, alguns ajustes podem ser feitos neste painel. Pode ser desejável se modificar o tamanho da fonte base (a fonte utilizada no “painel administrativo” é tipicamente menor do que a encontrada em posts e páginas) e claro, cores em geral. As cores constituem-se, no geral, de variações de cinza para mostrar linhas e texto, e duas cores primárias, que vem da interface Azul Turquesa do Tainacan. Estas são importantes para “links”, “botões”, “balões de ajuda” e “efeitos de mouse sobre itens”. Vale observar os efeitos resultantes na prévia do bloco para se ter uma ideia.
+Por fim, é possível alterar um pouco da aparência do formulário. Embora a estética dos componentes pode variar de acordo com o “tema” usado, alguns ajustes podem ser feitos neste painel. Pode ser desejável se modificar o tamanho da fonte base (a fonte utilizada no “painel administrativo” é tipicamente menor do que a encontrada em posts e páginas) e claro, cores em geral. As cores constituem-se, no geral, de variações de cinza para mostrar linhas e texto, e duas cores primárias, que vem da interface Azul Turquesa do Tainacan. Estas são importantes para “links”, “botões”, “balões de ajuda” e “efeitos de mouse sobre itens”. Vale observar os efeitos resultantes na prévia do bloco para se ter uma ideia. As cores ficam na aba “Estilos” das configurações do bloco.
 
 ![Acesse o painel de controle](_assets\images\133.png)
 

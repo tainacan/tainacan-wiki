@@ -20,7 +20,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    ![Acesse o painel de controle do WordPress e selecione Tainacan no menu lateral](\_assets\images\abrir-tainacan.png)
 
-3. Na seção “Coleções”, clique na “coleção” desejada;
+3. Na seção “Coleções”, clique em “Lista de itens” no cartão da “coleção” desejada;
 
    ![Acesse o painel de controle](\_assets\images\Selecao_Colecao.png)
 
@@ -72,6 +72,8 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
    > Nota: Se a “coleção” estiver configurada para exigir documento (a partir da versão 1.5), o “item” pode ser salvo como “rascunho” sem documento, mas só pode ser publicado com um arquivo, texto ou URL de fato preenchido. Escolher apenas o tipo de documento não basta. Consulte Coleções para saber mais.
 
    > Nota: A partir da versão 1.5.2, também é possível arrastar um arquivo do computador e soltá-lo sobre a área do documento, vazia ou já preenchida. Enquanto o arquivo está sobre a área, aparece o aviso “Solte o arquivo aqui para defini-lo como documento do item.”, e uma barra mostra o andamento do envio. Se o “item” já tiver documento, o Tainacan pergunta antes de substituí-lo, e o arquivo anterior continua nos anexos. Se você soltar vários arquivos, só o primeiro vira documento. Esse recurso só aparece quando o tipo de documento “Arquivo” está habilitado na “coleção”.
+
+   ![Área do documento com o aviso “Solte o arquivo aqui para defini-lo como documento do item.”](\_assets\images\area-do-documento-arrastar-e-soltar.png)
 
 6. Defina uma miniatura para o “item”
 
@@ -134,9 +136,11 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
     ● **“Descartar”**: A criação do “item” é interrompida, e os campos preenchidos não serão salvos.
 
-    > Nota: Até a versão 0.21.11, o rodapé tinha as opções “Publicar” e “Salvar como rascunho”, que aparecem na imagem abaixo. A partir da versão 0.21.12, o status é escolhido na janela de confirmação e, depois, no seletor do topo do formulário (veja o passo 7).
+    ![Rodapé do formulário de criação de item, com os botões “Descartar” e “Criar item”](\_assets\images\Criar_Itens_Descastar_Rascunho_Salvar.png)
 
-    ![Acesse o painel de controle](\_assets\images\Criar_Itens_Descastar_Rascunho_Salvar.png)
+    ![Janela “Tudo pronto para criar este item?”, com a escolha do status](\_assets\images\janela-tudo-pronto-para-criar-item.png)
+
+    > Nota: Até a versão 0.21.11, o rodapé tinha as opções “Publicar” e “Salvar como rascunho”. A partir da versão 0.21.12, o status é escolhido na janela de confirmação e, depois, no seletor do topo do formulário (veja o passo 7).
 
     
 #### ** Editar **
@@ -150,7 +154,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    ![Acesse o painel de controle do WordPress e selecione Tainacan no menu lateral](\_assets\images\abrir-tainacan.png)
 
-3. Na seção “coleções”, clique na “coleção” desejada;
+3. Na seção “Coleções”, clique em “Lista de itens” no cartão da “coleção” desejada;
 
    ![Acesse o painel de controle](\_assets\images\Selecao_Colecao.png)
 
@@ -170,7 +174,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    ● **“Enviar para lixeira”**: O “item” será enviado para a lixeira.
 
-   > Nota: Para mudar o status do “item” (por exemplo, voltar para “Rascunho”), use o seletor de status no canto superior direito do formulário. Até a versão 0.21.11, o rodapé tinha as opções “Atualizar”, “Enviar para a lixeira” e “Voltar para rascunho”, que aparecem na imagem abaixo.
+   > Nota: Para mudar o status do “item” (por exemplo, voltar para “Rascunho”), use o seletor de status no canto superior direito do formulário. Até a versão 0.21.11, o rodapé tinha as opções “Atualizar”, “Enviar para a lixeira” e “Voltar para rascunho”.
 
    ![Acesse o painel de controle](\_assets\images\Editar_itens_lixeira_rascunho_atualizar.png)
 
@@ -186,7 +190,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    ![Acesse o painel de controle do WordPress e selecione Tainacan no menu lateral](\_assets\images\abrir-tainacan.png)
 
-3. Na seção "coleções”, clique na “coleção” desejada;
+3. Na seção “Coleções”, clique em “Lista de itens” no cartão da “coleção” desejada;
 
    ![Acesse o painel de controle](\_assets\images\Selecao_Colecao.png)
 

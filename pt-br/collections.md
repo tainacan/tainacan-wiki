@@ -20,7 +20,7 @@ Para cada “coleção” você pode configurar um conjunto diferente de metadad
 
    ![Acesse o painel de controle do WordPress e selecione Tainacan no menu lateral](\_assets\images\abrir-tainacan.png)
 
-3. Clique em “criar coleção” na seção “coleções”;
+3. Clique em “Nova coleção” no cartão “Coleções”;
 
    ![Tela do Tainacan destacando o botão usado para criar uma nova coleção](\_assets\images\nova-colecao.png)
 
