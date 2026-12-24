@@ -8,15 +8,22 @@ O Tainacan é um _plugin_ para o _WordPress_, o que significa que ele incrementa
 - [Modos de Visualização Extra](/pt-br/plugin-extra-view-modes) - Adiciona vários modos de visualização alternativos para a lista de itens.
 - [WordPress 3DHOP](/pt-br/plugin-3d-hop) (Beta) - Adiciona suporte a documentos com modelos 3D utilizando o [3D HOP](http://3dhop.net/);
 
+### Plugins da comunidade
+
+Outros desenvolvedores também publicam plugins para o Tainacan. Eles não são mantidos pela equipe do Tainacan, então confira a compatibilidade antes de instalar. Alguns exemplos:
+
+- [Bauhaus File Cleanup for Tainacan](https://wordpress.org/plugins/bauhaus-file-cleanup-for-tainacan/ ':ignore') - Apaga do servidor os arquivos de um item quando ele é excluído permanentemente, evitando arquivos esquecidos;
+- [Bauhaus Accessibility](https://wordpress.org/plugins/bauhaus-accessibility/ ':ignore') - Adiciona ao site o tradutor de Libras VLibras e uma barra de acessibilidade. Não é exclusivo do Tainacan.
+
 ## Instalando os plugins
 
 Os plugins listados acima que não estão mais em fase beta já podem ser instalados diretamente pelo painel administrativo do _WordPress_. Basta pesquisar por "Tainacan" na página de plugins do painel administrativo do seu site. Já os que estão em beta previsam de ter sua instalação feita manualmente. Veja como a seguir
 
 ### Instalando um plugin pelo Painel
 
-Uma maneira visual de instalar os plugins que foram baixados é ir ao painel administrativo do _WordPress_, acessar a sessão de Plugins e clicar em "Adicionar novo". Isto te levará para a lista de plugins e no topo você verá o botão "Enviar plugin" onde você poderá selecionar seu arquivo `.zip`.
+Uma maneira visual de instalar os plugins que foram baixados é ir ao painel administrativo do _WordPress_, acessar a sessão de Plugins e clicar em "Adicionar plugin". Isto te levará para a tela "Instalar plugins" e no topo você verá o botão "Enviar plugin" onde você poderá selecionar seu arquivo `.zip`.
 
-![Instalando um plugin pelo painel do WordPress](../_assets/images/plugins_1.png)
+![Instalando um plugin pelo painel do WordPress](_assets/images/plugins_1.png)
 
 ### Instaling um plugin via WP-CLI
 

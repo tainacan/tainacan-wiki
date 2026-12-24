@@ -85,6 +85,9 @@ Permissões nível coleção existem em duas instâncias: a **geral**, que afeta
 | Deletar Itens de Outros 		| Deletar itens criados por outros usuários nesta coleção |
 | Deletar Itens Publicados 		| Deletar itens publicados nesta coleção |
 | Ver Itens Privadas 	   		| Acessar itens privadas nesta coleção |
+| Publicar itens				| Publicar itens nesta coleção. Sem esta permissão, o usuário só consegue salvar os próprios itens como rascunho ou pendente |
+| Editar itens privados			| Editar itens privados nesta coleção. Separada de "Editar Itens de Outros" a partir da versão 0.21.14 |
+| Excluir itens privados		| Excluir itens privados nesta coleção. Separada de "Deletar Itens de Outros" a partir da versão 0.21.14 |
 
 <!-- tabs:end -->
 

@@ -33,7 +33,7 @@ Os *“termos”* podem ter hierarquia, o que significa que quando você procura
 
    ![Acesse o painel de controle](\_assets\images\094.png)
 
-5. Na aba *“Taxonomia”* preencha os campos desejados: 
+5. Preencha os campos desejados. Os *“termos”* ficam na mesma tela, na área *“Termos”*: 
 
    ![Acesse o painel de controle](\_assets\images\095.png)
 
@@ -51,19 +51,21 @@ Os *“termos”* podem ter hierarquia, o que significa que quando você procura
 
    ​	ii. **“Privado”**: A *“taxonomia”* pode ser visualizada somente por editores do repositório; 
 
-   ​	iii. **“Rascunho”**: A *“taxonomia”* pode ser visualizada somente pelo seu autor; 
+   ​	iii. **“Pendente”**: A *“taxonomia”* aguarda revisão antes de ser publicada; 
 
-   ​	iv.**“Lixo”**: A *“taxonomia”*, e seus *“termos”*, não serão mais aplicados aos seus *“itens”* e poderão ser deletados permanentemente; 
+   f)**“Permitir hierarquia de termos”**: permite organizar os *“termos”* em níveis, com *“termo pai”* e *“termos filhos”*; 
 
-   ​	v.**“Habilitado para tipos de post”****:** permite habilitar esta *“Taxonomia”* para outros tipos de Posts no WordPress. 
+   g)**“Habilitado para tipos de post”**: permite habilitar esta *“Taxonomia”* para outros tipos de post do WordPress (“Posts”, “Páginas”, “Padrões” e “Coleções”). 
 
-6. Em seguida, clique na aba “Termos” e clique em “Criar Novo Termo” 
+   > Nota: uma *“taxonomia”* excluída vai para a aba *“Lixo”* da lista de taxonomias. Ali, ela e seus *“termos”* não são mais aplicados aos *“itens”* e podem ser excluídos permanentemente. 
+
+6. Em seguida, na área “Termos”, clique em “Novo Termo” 
 
    ![Acesse o painel de controle](\_assets\images\096.png)
 
 ### Criar Termos
 
-1.Clique em “Criar Novo Termo”;
+1.Clique em “Novo Termo”. Para criar vários de uma vez, use “Múltiplos termos”;
 
 ![Acesse o painel de controle](\_assets\images\097.png)
 
@@ -71,7 +73,7 @@ Os *“termos”* podem ter hierarquia, o que significa que quando você procura
 
 ![Acesse o painel de controle](\_assets\images\098.png)
 
-a. **“Imagem da Header”**: É possível adicionar uma imagem que aparece na visualização do “termo” de uma “taxonomia”, dependendo das configurações e do tema adotado. O tema padrão do Tainacan exibe a imagem da Header na página do “termo da taxonomia”;
+a. **“Imagem”**: É possível adicionar uma imagem que aparece na visualização do “termo” de uma “taxonomia”, dependendo das configurações e do tema adotado. O tema padrão do Tainacan exibe essa imagem na página do “termo da taxonomia”;
 
 b. **“Nome”**: nome do “termo” que fará parte da “taxonomia”;
 
@@ -81,7 +83,26 @@ d. **“Termo pai”**: determina o nível hierárquico do “termo” em relaç
 
 3.Clique em “Salvar” para concluir a criação do “termo”.
 
-Repita a ação para “adicionar novos termos”, clicando novamente em “Criar Novo Termo”. “Taxonomias” também podem ser criadas a partir do “importador de vocabulário”. Consulte Importador de Vocabulário para saber mais.
+Repita a ação para “adicionar novos termos”, clicando novamente em “Novo Termo”. “Taxonomias” também podem ser criadas a partir do “importador de vocabulário”. Consulte Importador de Vocabulário para saber mais.
+
+## Termos na página do item
+
+A partir da versão 1.1, quando a taxonomia é hierárquica, os termos de um item aparecem na página do item como uma lista aninhada, mostrando a hierarquia. Para isso, use a opção “Formatação HTML” como “Lista” no metadado de taxonomia (veja [Metadados](/pt-br/metadata.md)).
+
+## Página de capa do termo
+
+A partir da versão 1.2, assim como as coleções, cada termo pode ter uma **página de capa**. Com ela configurada, o link do termo abre uma página montada no editor de blocos, em vez da lista de itens do termo.
+
+## Taxonomias aplicadas a coleções (experimental)
+
+A partir da versão 1.0, é possível usar uma taxonomia para classificar as próprias coleções, por exemplo por instituição ou por tema:
+
+1. Na lista de taxonomias, crie uma taxonomia e, no campo **“Habilitado para tipos de post”**, marque “Coleções”. Prefira taxonomias sem hierarquia;
+2. Cadastre os termos;
+3. Nas configurações de cada coleção, aparece uma nova seção com os termos dessa taxonomia. Escolha os termos da coleção e salve;
+4. Na lista de coleções do painel, um filtro permite mostrar só as coleções ligadas a um termo.
+
+!>**Atenção**: Este recurso ainda é experimental.
 
 ## Editar taxonomias
 
@@ -99,9 +120,9 @@ Repita a ação para “adicionar novos termos”, clicando novamente em “Cria
 
 4. Clique na “taxonomia” desejada na “lista de taxonomias”:
 
-​	a. Altere os campos desejados na “aba taxonomia”;
+​	a. Altere os campos desejados;
 
-​	b. Na “aba termos” é possível “adicionar”, “editar” ou “excluir” termos desta “taxonomia”.
+​	b. Na área “Termos”, na mesma tela, é possível “adicionar”, “editar” ou “excluir” termos desta “taxonomia”.
 
 ### Editar termos
 
@@ -119,11 +140,11 @@ Repita a ação para “adicionar novos termos”, clicando novamente em “Cria
 
 4.Clique na “taxonomia” desejada na “lista de taxonomias”;
 
-5.Clique na aba “Termos”;
+5.Localize o “termo” na área “Termos”;
 
 ![Acesse o painel de controle](\_assets\images\096.png)
 
-6.Na “lista de termos”, selecione o desejado para edição e clique no “ícone de Lápis” à direita para abrir os campos de edição deste “termo”;
+6.Na “lista de termos”, passe o mouse sobre o termo desejado e clique no “ícone de Lápis” à direita para abrir os campos de edição deste “termo”;
 
 ![Acesse o painel de controle](\_assets\images\099.png)
 
@@ -175,7 +196,9 @@ Repita a ação para “adicionar novos termos”, clicando novamente em “Cria
 
 ![Acesse o painel de controle](\_assets\images\093.png)
 
-4.Clique no “ícone lixeira” à direita no “termo” que você deseja apagar;
+4.Clique na “taxonomia” desejada na “lista de taxonomias”;
+
+5.Na área “Termos”, passe o mouse sobre o “termo” que você deseja apagar e clique no “ícone lixeira” à direita;
 
 ![Acesse o painel de controle](\_assets\images\101.png)
 

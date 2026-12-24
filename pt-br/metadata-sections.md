@@ -21,6 +21,7 @@ Parte-se aqui do pressuposto que você já está familiarizado com o conceito e 
 - As seções podem possuir um número indefinido de metadados dentro de si, e estes podem ser trocados de uma seção para outra, a qualquer momento;
 - As seções **só podem ser removidas quando não possuem metadados** dentro de si;
 - A ordem das seções também pode ser alterada;
+- As seções podem ser **condicionais**, aparecendo apenas quando um metadado de outra seção tem determinado valor (a partir da versão 0.20). Veja [Seções condicionais](#seções-condicionais);
 - **Não existem seções nas configurações de metadados nível repositório**. Quando herdados nas coleções, os metadados de repositório aparecerão na _seção padrão_. De lá podem ser ordenados para outras seções se for necessário.
 
 ## Criando e Editando Seções
@@ -32,6 +33,19 @@ Como mencionado anteriormente, diferentemente dos metadados, a seção só exist
 3. Ao se clicar, o formulário de edição de seção aparecerá, onde é necessário preencher pelo menos o Nome da seção. Os demais campos são opcionais;
 4. Com a seção criada, uma nova área que pode receber metadados estará disponível, abaixo de seu título. Para esta área podem ser levados tando novos metadados (arrastando-se tipos de metadado para ela), quanto metadados existentes, oriundos da seção padrão ou de outras já criadas.
 5. Também pode ser trocada a ordem entre seções, movendo as com o arrastar e soltar, ou usando as setas ao lado do ícone de arraste.
+
+## Seções condicionais
+
+A partir da versão 0.20, uma seção pode ser exibida apenas quando um metadado de outra seção recebe determinado valor. Por exemplo: uma seção "Dados da restauração" que só aparece quando o metadado "Passou por restauração?" estiver preenchido com "Sim".
+
+1. Em uma seção, crie o metadado que servirá de condição, por exemplo do tipo Seleção, com as opções "Sim" e "Não";
+2. Edite a outra seção, a que deve aparecer sob condição, e configure as “Regras da seção condicional”: escolha o metadado que servirá de condição e o valor (ou valores) que fazem a seção aparecer;
+3. Lembre que metadados dentro de uma seção condicional não podem ser obrigatórios;
+4. Salve a seção.
+
+No formulário de edição do item, a seção condicional fica desabilitada até que a condição seja atendida. Na página pública do item, ela não é exibida enquanto a condição não for atendida.
+
+> Nota: A partir da versão 1.5, quando a condição usa um metadado de taxonomia hierárquica, um termo filho também atende a condição do termo pai. Por exemplo, uma seção condicionada ao termo "Mamíferos" passa a aparecer para um item classificado como "Gatos".
 
 ## Removendo Seções
 
