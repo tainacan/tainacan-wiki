@@ -66,6 +66,14 @@ Aqui podem ser configurados:
 
 <!-- tabs:end -->
 
+### Novidades da galeria
+
+- **Tamanho e recorte das miniaturas** (a partir da versão 0.21.5): a galeria pode carregar as imagens sem recorte ou em outros tamanhos, com a opção “Miniaturas com altura fixa”. Nas páginas públicas do tema, isso depende das configurações do tema (como as do plugin de integração com o Blocksy);
+- **Tela cheia em documentos de URL** (a partir da versão 1.3): com a opção “Permitir tela cheia em iframe forçado”, documentos do tipo URL exibidos em iframe podem ser abertos em tela cheia;
+- **Capa do PDF no lugar do leitor** (a partir da versão 1.4): a opção “Mostrar a capa do PDF ao invés do leitor embutido” exibe uma imagem de prévia do PDF, em vez de carregar o leitor na página;
+- **Botão “Expandir”** (a partir da versão 1.4): aparece ao lado do botão de download e abre a imagem ou a capa do PDF no visualizador ampliado. Vídeos, áudios e conteúdos incorporados mantêm os próprios controles;
+- **Layout das miniaturas** (a partir da versão 1.4): nas configurações de miniaturas, a opção “Layout” oferece Carrossel (padrão), Grade ou Lista. Vale também para o bloco de galeria de itens.
+
 ## Formulário de Submissão de Itens
 
 Na versão 0.17 do Tainacan, um novo recurso de submissão de itens foi apresentado, que é possível graças a este bloco e algumas configurações feitas na coleção. Para entender o funcionamento dele, recomendamos a leitura da página que trata do assunto como um todo: [Submissão de Itens](/pt-br/item-submission).

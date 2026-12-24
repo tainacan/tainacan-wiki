@@ -20,7 +20,7 @@ Para cada “coleção” você pode configurar um conjunto diferente de metadad
 
    ![Acesse o painel de controle do WordPress e selecione Tainacan no menu lateral](\_assets\images\abrir-tainacan.png)
 
-3. Clique em “criar coleção” na seção “coleções”;
+3. Clique em “Nova coleção” no cartão “Coleções”;
 
    ![Tela do Tainacan destacando o botão usado para criar uma nova coleção](\_assets\images\nova-colecao.png)
 
@@ -71,6 +71,8 @@ Para cada “coleção” você pode configurar um conjunto diferente de metadad
 12. O campo “Slug” permite alterar a URL desta “coleção”. Por padrão, ela é criada a partir do nome da “coleção”, mas pode ser alterada neste campo;
 
     ![O campo Slug permite alterar a URL da coleção](\_assets\images\slug-da-colecao.png)
+
+    > Nota: O formulário da “coleção” também tem a seção “Opções do formulário de edição de item”. Nela ficam, entre outras: os “Tipos de documento habilitados” (Arquivo, URL, Texto simples); a opção “Edição de conteúdo do documento” (a partir da versão 1.2, veja [Inserir e editar arquivos](/pt-br/inserir-e-editar-arquivos.md)); e, a partir da versão 0.21.12, as opções “Permitir mudar o slug do item”, “Permitir mudar o autor do item” e “Permitir habilitar comentários nos itens”, que fazem aparecer nos “itens” a área de publicação, cujo nome pode ser trocado em “Rótulo da área de publicação”. A partir da versão 1.5, a opção “Exigir documento” impede que um “item” seja publicado sem documento (ele ainda pode ser salvo como “rascunho”). Essa regra vale também para o bloco de Submissão de Itens. Consulte Itens para saber mais.
 
 13. Clique em “Salvar e ir para Metadados” para acessar a configuração de metadados desta “coleção”. Consulte Metadados para saber mais;
 

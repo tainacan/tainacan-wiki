@@ -1,6 +1,27 @@
 # Versões
 
-Aqui apresentamos links e detalhes sobre as versões lançadas do plugin Tainacan. Recomendamos, especialmente enquanto estamos em Beta, utilizar sempre a versão mais recente.
+Aqui apresentamos links e detalhes sobre as versões lançadas do plugin Tainacan. Recomendamos utilizar sempre a versão mais recente.
+
+## Versões 0.20 a 1.5
+
+A partir da versão 0.20, as novidades de cada versão estão descritas nas páginas desta wiki, sempre com a indicação “a partir da versão…”. As notas completas ficam nos [posts de lançamento do blog](https://tainacan.org/en/category/releases-en/ ":ignore") e nas [versões publicadas no GitHub](https://github.com/tainacan/tainacan/releases ":ignore"). Resumo das principais:
+
+| Versão | Principais novidades |
+|--------|----------------------|
+| 0.20 | [Metadado GeoCoordenada](/pt-br/metadata.md#geocoordenada-geolocalização) e [modo Mapa](/pt-br/view-modes.md), [seções condicionais](/pt-br/metadata-sections.md#seções-condicionais), seções como etapas na [Submissão de Itens](/pt-br/item-submission.md), variações do bloco Loop de consulta |
+| 0.21.5 | Mais metadados e modos de visualização no bloco de lista de itens, tamanho e recorte das miniaturas na galeria |
+| 0.21.7 | [Modo Mosaico](/pt-br/view-modes.md), [filtros de Intersecção e filtros horizontais](/pt-br/filters.md) |
+| 0.21.12 | [“Data da publicação”](/pt-br/items.md) do item (autor e slug), seletor de status no topo do formulário, colunas `special_item_author` e `special_item_slug` no [importador](/pt-br/importers.md) |
+| 0.21.14 | Status [“Pendente”](/pt-br/items.md) e [permissões](/pt-br/capabilities.md) próprias para itens privados |
+| 1.0 | [Novo painel administrativo](/pt-br/admin-panel.md), [Página de Configurações](/pt-br/settings-page.md), [Aparência do Admin](/pt-br/admin-appearance.md) por função, “Meus itens”, bloco de Itens Relacionados a Este, página de Processos |
+| 1.0.1 | Operadores “Possui valor” e “Não possui valor” na [busca avançada](/pt-br/search.md) |
+| 1.0.2 | Paleta de comandos e melhorias de acessibilidade |
+| 1.1 | [Atividades](/pt-br/activities.md) refeitas, metadados multivalorados como lista, hierarquia de termos no item, desativar blocos |
+| 1.2 | [Edição do conteúdo extraído e texto alternativo com IA](/pt-br/inserir-e-editar-arquivos.md), [OAI-PMH](/pt-br/oai-pmh.md) refeito, página de capa do termo |
+| 1.3 | Novas opções de [filtros](/pt-br/filters.md) e de [busca avançada](/pt-br/search.md), tipo de entrada do metadado Seleção |
+| 1.4 | Novidades na [galeria de mídias](/pt-br/block-item.md), processos mais confiáveis, mais segurança |
+| 1.5 | Texto formatado, “Exigir documento”, ordenação por relevância, migração de logs pelo painel |
+| 1.5.2 | [Importador OAI-PMH](/pt-br/importers.md#importador-oai-pmh) oficial, “Pesquise enquanto você digita” na [busca](/pt-br/search.md), arrastar e soltar o documento no formulário do item |
 
 ## Tainacan Beta 0.19
 

@@ -21,6 +21,8 @@ O conteúdo do PDF indexado será pesquisado sempre que você usar o recurso "pe
 
 Você também pode pesquisar o conteúdo dos PDFs usando a pesquisa avançada. Existe uma nova opção chamada "Documento" que pesquisará dentro do conteúdo dos arquivos PDFs indexados.
 
+> Nota: A partir da versão 1.2, o texto extraído de cada documento pode ser corrigido ou extraído de novo no formulário do item. Veja [Inserir e editar arquivos](/pt-br/inserir-e-editar-arquivos.md#conteúdo-extraído-do-documento). Na mesma versão, os itens cujo documento é do tipo Texto também passaram a aparecer na busca pelo conteúdo do documento.
+
 ## Indexando arquivos existentes
 Se ao habilitar o recurso já houver arquivos PDF em seu repositório sendo utilizados como documentos dos itens, é possível executar um comando para indexar todos eles. Isso é feito utilizando a ferramenta CLI do WP.
 

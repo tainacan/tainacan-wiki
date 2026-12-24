@@ -18,7 +18,7 @@ Na página de configuração de toda “Coleção”, há um campo que permite h
 
    ![Acesse o painel de controle](_assets\images\120.png)
 
-2. No canto inferior direito, habilite a função "Permitir a submissão de item";
+2. Na seção “Opções de submissão de itens”, habilite a função "Permitir a submissão de item";
 
    ![Acesse o painel de controle](_assets\images\121.png)
 
@@ -30,7 +30,9 @@ Na página de configuração de toda “Coleção”, há um campo que permite h
 
 Se estiver no seu interesse abrir sua “coleção” para usuários anônimos, é importante entender que os “itens” não terão registro de “quem” os criou. No sistema administrativo, o campo “Criado por” conterá apenas a informação “anônimo”. Pode ser útil, neste caso, criar um “Metadado” que identifique o **autor da submissão**, como por exemplo, um “metadado tipo Texto” chamado “Nome do usuário”, marcado como obrigatório.
 
-**“Status padrão”**: Todo “item” criado pelo formulário, terá um “status padrão”. Para garantir que os “itens” possam ser validados antes de irem parar na coleção pública, recomenda-se manter o seu status como “Privado” ou “Rascunho”. A principal diferença é que “itens rascunho” não precisam ter sido completados, portanto nem toda validação de “metadados obrigatórios”, por exemplo, foi feita. “Itens privados” só serão vistos por usuários logados e com permissão para tal, possivelmente revisores do seu fluxo de aprovação de “itens”.
+**“Status padrão”**: Todo “item” criado pelo formulário, terá um “status padrão”. Para garantir que os “itens” possam ser validados antes de irem parar na coleção pública, recomenda-se não escolher “Publicado”. As opções são “Publicado”, “Privado”, “Pendente” (aguardando revisão antes de publicar) e “Rascunho”. A principal diferença é que “itens rascunho” não precisam ter sido completados, portanto nem toda validação de “metadados obrigatórios”, por exemplo, foi feita. “Itens privados” só serão vistos por usuários logados e com permissão para tal, possivelmente revisores do seu fluxo de aprovação de “itens”.
+
+> Nota: Se a “coleção” estiver configurada para “Exigir documento” (a partir da versão 1.5), o formulário de submissão também só aceita o envio com um documento preenchido. Consulte Coleções para saber mais.
 
 **“Usar a verificação reCAPTCHA no formulário de submissão”**: Por fim, como em qualquer formulário na Web, é importante proteger seu site contra ataques de usuários mal intencionados. Detalhamos melhor a funcionalidade da opção “Usar a verificação reCAPTCHA no formulário de submissão” em uma sessão separada.
 
@@ -95,7 +97,7 @@ Clique no “_bloco de submissão do item”_ e depois na _“engrenagem”_ que
 
 ![Acesse o painel de controle](_assets\images\128.png)
 
-Por padrão, esta informação aparece como na imagem abaixo:
+Depois do envio, a mensagem aparece como na imagem abaixo. Se você não preencher estes campos, o bloco usa um texto padrão, que pode aparecer em inglês:
 
 ![Acesse o painel de controle](\_assets\images\form_submission.png)
 
@@ -111,6 +113,8 @@ Como é possível notar na prévia do bloco, o _“formulário de submissão de 
 2. A “Miniatura”, que representará o “item” nas listagens e que por padrão é gerada automaticamente a partir do “Documento”, mas pode ser submetida pelo usuário;
 3. A “lista de Anexos”, que pode ser de um ou mais arquivos relacionados de alguma maneira ao “item”;
 4. A “lista de Metadados”, que constitui as informações gerais do “item” e dá cara aos dados exigidos pelo formulário.
+
+> Nota: A partir da versão 0.20, se a “coleção” tiver [seções de metadados](/pt-br/metadata-sections.md), o bloco tem a opção “Mostrar as seções de metadados como passos no formulário”, que exibe cada seção como uma etapa, como nos formulários de várias páginas. Cada etapa termina com um botão de avançar, e o botão de enviar aparece só na última.
 
 Estes rótulos podem fazer sentido na interface administrativa do Tainacan mas, talvez você prefira usar termos que comuniquem melhor com o seu público. Por exemplo, talvez “Informações” seja mais claro que “Metadados” e “Arquivos extras” seja melhor que “Anexos”. Por isto, nesta sessão você pode alterar estes rótulos. Você também pode optar por deixá-los em branco, o que ocultará estas separações entres as sessões, dando uma noção de unidade aos campos do formulário.
 
@@ -156,7 +160,7 @@ Este painel agrupa todas as funcionalidades de “esconder/mostrar” os demais 
 
 ### Cores e Tamanho
 
-Por fim, é possível alterar um pouco da aparência do formulário. Embora a estética dos componentes pode variar de acordo com o “tema” usado, alguns ajustes podem ser feitos neste painel. Pode ser desejável se modificar o tamanho da fonte base (a fonte utilizada no “painel administrativo” é tipicamente menor do que a encontrada em posts e páginas) e claro, cores em geral. As cores constituem-se, no geral, de variações de cinza para mostrar linhas e texto, e duas cores primárias, que vem da interface Azul Turquesa do Tainacan. Estas são importantes para “links”, “botões”, “balões de ajuda” e “efeitos de mouse sobre itens”. Vale observar os efeitos resultantes na prévia do bloco para se ter uma ideia.
+Por fim, é possível alterar um pouco da aparência do formulário. Embora a estética dos componentes pode variar de acordo com o “tema” usado, alguns ajustes podem ser feitos neste painel. Pode ser desejável se modificar o tamanho da fonte base (a fonte utilizada no “painel administrativo” é tipicamente menor do que a encontrada em posts e páginas) e claro, cores em geral. As cores constituem-se, no geral, de variações de cinza para mostrar linhas e texto, e duas cores primárias, que vem da interface Azul Turquesa do Tainacan. Estas são importantes para “links”, “botões”, “balões de ajuda” e “efeitos de mouse sobre itens”. Vale observar os efeitos resultantes na prévia do bloco para se ter uma ideia. As cores ficam na aba “Estilos” das configurações do bloco.
 
 ![Acesse o painel de controle](_assets\images\133.png)
 

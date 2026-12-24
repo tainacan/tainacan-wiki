@@ -4,6 +4,7 @@
   - [Perguntas Frequentes](pt-br/faq.md 'Perguntas Frequentes sobre o Tainacan - Tainacan Wiki')
   - [Conceitos Gerais](pt-br/general-concepts.md ' Conceitos Gerais sobre o Tainacan - Tainacan Wiki')
   - [Primeiros Passos](pt-br/getting-started.md 'Primeiros Passos com o Tainacan - Tainacan Wiki')
+  - [Conhecendo o Painel](pt-br/admin-panel.md 'Conheça o painel administrativo do Tainacan - Tainacan Wiki')
 - Instalação e configuração
   - [**Instalando o Tainacan**](pt-br/instalacao.md 'Instalando o Tainacan - Tainacan Wiki')
   - [Instalando em uma máquina Windows local](pt-br/xampp.md 'Instalando o plugin em uma máquina Windows local (sem servidor) - Tainacan Wiki')
@@ -16,6 +17,8 @@
   - [Metadados](pt-br/metadata.md 'O que são e como gerenciar Metadados no Tainacan  - Tainacan Wiki')
   - [Seções de Metadados](pt-br/metadata-sections.md 'O que são e como gerenciar as Seções de Metadados no Tainacan  - Tainacan Wiki')
   - [Filtros](pt-br/filters.md 'O que são e como gerenciar Filtros no Tainacan  - Tainacan Wiki')
+  - [Busca e Busca Avançada](pt-br/search.md 'Como usar a busca textual e a busca avançada no Tainacan - Tainacan Wiki')
+  - [Modos de Visualização](pt-br/view-modes.md 'Os modos de visualização das listas de itens no Tainacan - Tainacan Wiki')
   - [Taxonomias](pt-br/taxonomies.md 'O que são e como gerenciar Taxonomias no Tainacan  - Tainacan Wiki')
   - [Atividades](pt-br/activities.md 'O que são e como usar Atividades - ou Logs - no Tainacan  - Tainacan Wiki')
   - [Importadores](pt-br/importers.md 'O que são e como usar Importadores no Tainacan - Tainacan Wiki')
@@ -26,6 +29,7 @@
   - [Configurações](pt-br/settings-page.md 'Uma visão detalhada da Página de Configurações do Plugin. - Tainacan Wiki')
   - [Permissões e Usuários](pt-br/users-roles.md 'Gerenciando Permissões e Funções de Usuários no Tainacan - Tainacan Wiki')
   - [Inserir e editar arquivos](pt-br/inserir-e-editar-arquivos.md 'Inserção e edição de arquivos - Tainacan Wiki')
+  - [Interoperabilidade (OAI-PMH)](pt-br/oai-pmh.md 'Coleta de metadados pelo protocolo OAI-PMH - Tainacan Wiki')
 - Páginas, Temas e Blocos
   - [Páginas do Tainacan](pt-br/tainacan-pages.md 'As Páginas geradas pelo plugin Tainacan - Tainacan Wiki')
   - [Temas Compatíveis](pt-br/theme.md 'Os temas que oferecem suporte ao Tainacan')

@@ -9,7 +9,7 @@
   - [Instalación en una máquina Windows local](es-mx/xampp.md "Instalando plugin Tainacan de forma local en una computadora con Windows (sin servidor) - Tainacan Wiki")
   - [Mejoramiento](es-mx/optimization.md "Estrategias para mejoramiento del plugin Tainacan - Tainacan Wiki")
   - [Alojamiento](es-mx/hosting.md "Opciones de alojamiento del plugin Tainacan - Tainacan Wiki")
-  - [Tainacan CLI](es-mx/tainacan-cli.md.md "Tainacan WP-CLI")
+  - [Tainacan CLI](es-mx/tainacan-cli.md "Tainacan WP-CLI")
 - Usando Tainacan
   - [Colecciones](es-mx/collections.md "Qué son y como gestionar colecciones en Tainacan - Tainacan Wiki")
   - [Elementos](es-mx/items.md "Qué son y como gestionar elementos en Tainacan  - Tainacan Wiki")
@@ -42,5 +42,5 @@
   - [:link:Foro Comunitario](https://tainacan.discourse.group ":ignore")
   - [Contribuir a este Wiki](es-mx/CONTRIBUTING.md "Cómo contribuir a la Wiki de Tainacan - Tainacan Wiki")
   - [Prueba de versión](es-mx/release-testing.md "Cómo realizar pruebas de versión de Tainacan - Tainacan Wiki")
-  - [Procesamiento de datos y archivos](es-mx/data-processing "Un poco sobre procesamiento de datos y archivos - Tainacan Wiki")
+  - [Procesamiento de datos y archivos](es-mx/data-processing.md "Un poco sobre procesamiento de datos y archivos - Tainacan Wiki")
   - [:link:OpenRefine](http://openrefine.org/ ":ignore")
